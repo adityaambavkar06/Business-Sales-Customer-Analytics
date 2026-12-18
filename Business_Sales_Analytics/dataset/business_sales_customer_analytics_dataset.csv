@@ -1,0 +1,601 @@
+Order_ID,Order_Date,Ship_Date,Customer_ID,Customer_Name,Gender,Age,Customer_Segment,City,State,Region,Product_ID,Product_Name,Category,Sub_Category,Quantity,Unit_Price,Unit_Cost,Discount,Sales,Cost,Profit,Payment_Mode,Order_Status,Sales_Channel
+ORD00001,2024-06-08,2024-06-15,C0001,Customer 001,Female,55,Small Business,Pune,Maharashtra,West,P001,Laptop,Electronics,Computers,3,62346.19,52000,0.0,187038.57,156000,31038.57,Net Banking,Delivered,Mobile App
+ORD00002,2025-01-31,2025-02-06,C0089,Customer 089,Female,62,Consumer,Bhubaneswar,Odisha,East,P006,Notebook Pack,Stationery,Notebooks,2,434.03,220,0.1,781.25,440,341.25,Net Banking,Returned,Online
+ORD00003,2025-01-27,2025-02-01,C0063,Customer 063,Female,35,Corporate,Chennai,Tamil Nadu,South,P007,Pen Set,Stationery,Writing,2,241.21,90,0.2,385.94,180,205.94,Net Banking,Delivered,Online
+ORD00004,2024-04-04,2024-04-05,C0138,Customer 138,Female,49,Small Business,Mumbai,Maharashtra,West,P006,Notebook Pack,Stationery,Notebooks,5,441.21,220,0.05,2095.75,1100,995.75,UPI,Delivered,Store
+ORD00005,2025-12-10,2025-12-13,C0061,Customer 061,Male,60,Consumer,Kolkata,West Bengal,East,P008,Coffee Maker,Home Appliances,Kitchen,1,4237.09,2800,0.0,4237.09,2800,1437.09,Debit Card,Delivered,Online
+ORD00006,2024-12-14,2024-12-18,C0045,Customer 045,Female,45,Consumer,Bhubaneswar,Odisha,East,P006,Notebook Pack,Stationery,Notebooks,1,452.96,220,0.1,407.66,220,187.66,Credit Card,Delivered,Store
+ORD00007,2025-03-26,2025-03-29,C0089,Customer 089,Female,62,Consumer,Bhubaneswar,Odisha,East,P008,Coffee Maker,Home Appliances,Kitchen,2,4171.2,2800,0.1,7508.16,5600,1908.16,Net Banking,Delivered,Online
+ORD00008,2025-08-13,2025-08-19,C0145,Customer 145,Male,51,Consumer,Kolkata,West Bengal,East,P007,Pen Set,Stationery,Writing,3,250.09,90,0.2,600.22,270,330.22,Cash on Delivery,Delivered,Mobile App
+ORD00009,2025-01-14,2025-01-20,C0037,Customer 037,Male,22,Consumer,Pune,Maharashtra,West,P004,Office Chair,Furniture,Chairs,2,8136.25,5600,0.0,16272.5,11200,5072.5,Debit Card,Delivered,Online
+ORD00010,2025-02-16,2025-02-19,C0012,Customer 012,Male,35,Consumer,Bhubaneswar,Odisha,East,P004,Office Chair,Furniture,Chairs,3,8706.29,5600,0.05,24812.93,16800,8012.93,UPI,Delivered,Mobile App
+ORD00011,2024-10-30,2024-11-02,C0106,Customer 106,Female,33,Corporate,Jaipur,Rajasthan,North,P011,Backpack,Fashion,Bags,4,1731.54,950,0.1,6233.54,3800,2433.54,UPI,Delivered,Mobile App
+ORD00012,2024-11-24,2024-11-30,C0012,Customer 012,Male,35,Consumer,Bhubaneswar,Odisha,East,P012,Monitor,Electronics,Computers,3,14797.84,10800,0.1,39954.17,32400,7554.17,Credit Card,Delivered,Store
+ORD00013,2025-05-07,2025-05-09,C0051,Customer 051,Male,57,Consumer,Bengaluru,Karnataka,South,P001,Laptop,Electronics,Computers,4,62828.39,52000,0.0,251313.56,208000,43313.56,Debit Card,Delivered,Mobile App
+ORD00014,2024-05-26,2024-06-01,C0144,Customer 144,Male,56,Corporate,Delhi,Delhi,North,P007,Pen Set,Stationery,Writing,5,248.71,90,0.0,1243.55,450,793.55,Cash on Delivery,Delivered,Online
+ORD00015,2024-01-31,2024-02-04,C0126,Customer 126,Male,25,Consumer,Bhubaneswar,Odisha,East,P010,Running Shoes,Fashion,Footwear,3,3097.9,1900,0.0,9293.7,5700,3593.7,Debit Card,Delivered,Online
+ORD00016,2024-05-20,2024-05-23,C0095,Customer 095,Female,29,Consumer,Kolkata,West Bengal,East,P003,Headphones,Electronics,Accessories,1,3497.65,2100,0.1,3147.89,2100,1047.89,Debit Card,Delivered,Online
+ORD00017,2025-09-15,2025-09-20,C0127,Customer 127,Male,36,Consumer,Jaipur,Rajasthan,North,P011,Backpack,Fashion,Bags,3,1847.32,950,0.1,4987.76,2850,2137.76,Net Banking,Delivered,Online
+ORD00018,2025-10-05,2025-10-08,C0112,Customer 112,Female,59,Consumer,Hyderabad,Telangana,South,P007,Pen Set,Stationery,Writing,5,256.72,90,0.05,1219.42,450,769.42,Cash on Delivery,Delivered,Store
+ORD00019,2024-08-10,2024-08-15,C0065,Customer 065,Male,23,Consumer,Pune,Maharashtra,West,P011,Backpack,Fashion,Bags,1,1799.79,950,0.05,1709.8,950,759.8,Cash on Delivery,Delivered,Online
+ORD00020,2025-12-29,2026-01-05,C0004,Customer 004,Female,39,Small Business,Kolkata,West Bengal,East,P005,Desk,Furniture,Tables,4,11806.63,8200,0.0,47226.52,32800,14426.52,Net Banking,Delivered,Online
+ORD00021,2025-05-19,2025-05-23,C0092,Customer 092,Male,46,Consumer,Chennai,Tamil Nadu,South,P012,Monitor,Electronics,Computers,3,13785.61,10800,0.1,37221.15,32400,4821.15,Credit Card,Delivered,Store
+ORD00022,2025-06-04,2025-06-11,C0079,Customer 079,Male,62,Consumer,Mumbai,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,5,4309.8,2800,0.05,20471.55,14000,6471.55,Net Banking,Delivered,Store
+ORD00023,2025-03-31,2025-04-06,C0043,Customer 043,Female,33,Consumer,Mumbai,Maharashtra,West,P012,Monitor,Electronics,Computers,3,14837.0,10800,0.0,44511.0,32400,12111.0,Cash on Delivery,Delivered,Store
+ORD00024,2024-10-31,2024-11-07,C0145,Customer 145,Male,51,Consumer,Kolkata,West Bengal,East,P008,Coffee Maker,Home Appliances,Kitchen,1,4298.18,2800,0.05,4083.27,2800,1283.27,Cash on Delivery,Delivered,Online
+ORD00025,2024-08-05,2024-08-06,C0001,Customer 001,Female,55,Small Business,Pune,Maharashtra,West,P002,Smartphone,Electronics,Mobiles,3,29359.51,21000,0.05,83674.6,63000,20674.6,Net Banking,Delivered,Mobile App
+ORD00026,2024-02-24,2024-03-01,C0037,Customer 037,Male,22,Consumer,Pune,Maharashtra,West,P005,Desk,Furniture,Tables,4,12362.47,8200,0.1,44504.89,32800,11704.89,UPI,Returned,Mobile App
+ORD00027,2024-02-10,2024-02-13,C0036,Customer 036,Female,52,Consumer,Nagpur,Maharashtra,West,P001,Laptop,Electronics,Computers,5,66139.49,52000,0.0,330697.45,260000,70697.45,UPI,Delivered,Mobile App
+ORD00028,2025-06-24,2025-06-30,C0002,Customer 002,Female,51,Small Business,Pune,Maharashtra,West,P011,Backpack,Fashion,Bags,2,1752.22,950,0.0,3504.44,1900,1604.44,Cash on Delivery,Delivered,Mobile App
+ORD00029,2025-11-25,2025-11-29,C0067,Customer 067,Female,27,Corporate,Pune,Maharashtra,West,P001,Laptop,Electronics,Computers,2,64358.81,52000,0.0,128717.62,104000,24717.62,Net Banking,Delivered,Store
+ORD00030,2024-10-29,2024-11-04,C0039,Customer 039,Male,26,Corporate,Hyderabad,Telangana,South,P003,Headphones,Electronics,Accessories,3,3429.63,2100,0.15,8745.56,6300,2445.56,Credit Card,Delivered,Online
+ORD00031,2025-02-05,2025-02-12,C0018,Customer 018,Male,18,Corporate,Kolkata,West Bengal,East,P004,Office Chair,Furniture,Chairs,5,8365.64,5600,0.0,41828.2,28000,13828.2,UPI,Delivered,Mobile App
+ORD00032,2025-04-10,2025-04-13,C0081,Customer 081,Male,57,Consumer,Nagpur,Maharashtra,West,P012,Monitor,Electronics,Computers,4,14608.56,10800,0.0,58434.24,43200,15234.24,Debit Card,Cancelled,Store
+ORD00033,2024-02-14,2024-02-17,C0111,Customer 111,Female,53,Corporate,Mumbai,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,3,4046.43,2800,0.05,11532.33,8400,3132.33,Cash on Delivery,Delivered,Online
+ORD00034,2025-02-09,2025-02-10,C0053,Customer 053,Male,31,Corporate,Mumbai,Maharashtra,West,P003,Headphones,Electronics,Accessories,2,3445.15,2100,0.1,6201.27,4200,2001.27,Debit Card,Delivered,Mobile App
+ORD00035,2025-01-02,2025-01-06,C0145,Customer 145,Male,51,Consumer,Kolkata,West Bengal,East,P010,Running Shoes,Fashion,Footwear,5,3115.23,1900,0.15,13239.73,9500,3739.73,Credit Card,Delivered,Mobile App
+ORD00036,2025-12-19,2025-12-25,C0046,Customer 046,Male,19,Consumer,Nagpur,Maharashtra,West,P007,Pen Set,Stationery,Writing,2,244.98,90,0.1,440.96,180,260.96,Debit Card,Delivered,Online
+ORD00037,2024-09-10,2024-09-17,C0027,Customer 027,Male,44,Corporate,Mumbai,Maharashtra,West,P002,Smartphone,Electronics,Mobiles,1,28817.53,21000,0.1,25935.78,21000,4935.78,Credit Card,Delivered,Online
+ORD00038,2025-11-24,2025-12-01,C0130,Customer 130,Female,63,Small Business,Kolkata,West Bengal,East,P006,Notebook Pack,Stationery,Notebooks,3,468.11,220,0.15,1193.68,660,533.68,Net Banking,Delivered,Online
+ORD00039,2024-08-21,2024-08-22,C0026,Customer 026,Female,31,Corporate,Kolkata,West Bengal,East,P007,Pen Set,Stationery,Writing,3,250.32,90,0.2,600.77,270,330.77,Net Banking,Delivered,Online
+ORD00040,2025-06-23,2025-06-24,C0141,Customer 141,Female,49,Consumer,Nagpur,Maharashtra,West,P012,Monitor,Electronics,Computers,2,13870.02,10800,0.0,27740.04,21600,6140.04,UPI,Delivered,Store
+ORD00041,2024-02-04,2024-02-05,C0119,Customer 119,Male,40,Corporate,Chennai,Tamil Nadu,South,P004,Office Chair,Furniture,Chairs,5,8126.45,5600,0.05,38600.64,28000,10600.64,UPI,Delivered,Online
+ORD00042,2024-12-24,2024-12-27,C0147,Customer 147,Male,53,Small Business,Hyderabad,Telangana,South,P004,Office Chair,Furniture,Chairs,2,8170.26,5600,0.0,16340.52,11200,5140.52,Debit Card,Delivered,Online
+ORD00043,2024-07-19,2024-07-23,C0017,Customer 017,Female,50,Consumer,Nagpur,Maharashtra,West,P007,Pen Set,Stationery,Writing,1,257.01,90,0.05,244.16,90,154.16,Credit Card,Delivered,Online
+ORD00044,2025-03-12,2025-03-14,C0035,Customer 035,Male,30,Corporate,Chennai,Tamil Nadu,South,P004,Office Chair,Furniture,Chairs,5,8269.01,5600,0.1,37210.55,28000,9210.55,Debit Card,Delivered,Mobile App
+ORD00045,2024-12-27,2024-12-31,C0073,Customer 073,Female,24,Small Business,Kolkata,West Bengal,East,P001,Laptop,Electronics,Computers,5,62057.93,52000,0.0,310289.65,260000,50289.65,Net Banking,Delivered,Mobile App
+ORD00046,2025-11-12,2025-11-14,C0014,Customer 014,Female,50,Corporate,Hyderabad,Telangana,South,P001,Laptop,Electronics,Computers,5,65780.97,52000,0.0,328904.85,260000,68904.85,UPI,Delivered,Store
+ORD00047,2025-05-16,2025-05-22,C0035,Customer 035,Male,30,Corporate,Chennai,Tamil Nadu,South,P008,Coffee Maker,Home Appliances,Kitchen,3,4250.03,2800,0.15,10837.58,8400,2437.58,UPI,Delivered,Mobile App
+ORD00048,2024-07-31,2024-08-02,C0150,Customer 150,Female,47,Consumer,Jaipur,Rajasthan,North,P011,Backpack,Fashion,Bags,2,1818.62,950,0.05,3455.38,1900,1555.38,Cash on Delivery,Cancelled,Online
+ORD00049,2024-04-18,2024-04-21,C0111,Customer 111,Female,53,Corporate,Mumbai,Maharashtra,West,P010,Running Shoes,Fashion,Footwear,3,3109.23,1900,0.1,8394.92,5700,2694.92,Net Banking,Delivered,Online
+ORD00050,2025-09-21,2025-09-22,C0124,Customer 124,Male,61,Consumer,Jaipur,Rajasthan,North,P001,Laptop,Electronics,Computers,4,62825.67,52000,0.0,251302.68,208000,43302.68,Credit Card,Delivered,Store
+ORD00051,2025-08-25,2025-08-28,C0046,Customer 046,Male,19,Consumer,Nagpur,Maharashtra,West,P009,Mixer Grinder,Home Appliances,Kitchen,1,5390.57,3700,0.1,4851.51,3700,1151.51,Cash on Delivery,Delivered,Store
+ORD00052,2025-08-02,2025-08-06,C0010,Customer 010,Female,20,Corporate,Chennai,Tamil Nadu,South,P003,Headphones,Electronics,Accessories,1,3330.8,2100,0.0,3330.8,2100,1230.8,Cash on Delivery,Cancelled,Store
+ORD00053,2025-02-22,2025-03-01,C0059,Customer 059,Female,25,Consumer,Mumbai,Maharashtra,West,P002,Smartphone,Electronics,Mobiles,1,28341.02,21000,0.1,25506.92,21000,4506.92,Cash on Delivery,Delivered,Online
+ORD00054,2024-04-06,2024-04-09,C0068,Customer 068,Male,64,Consumer,Bengaluru,Karnataka,South,P008,Coffee Maker,Home Appliances,Kitchen,2,3997.63,2800,0.15,6795.97,5600,1195.97,Net Banking,Delivered,Online
+ORD00055,2025-09-04,2025-09-06,C0128,Customer 128,Male,62,Consumer,Bhubaneswar,Odisha,East,P011,Backpack,Fashion,Bags,4,1781.31,950,0.1,6412.72,3800,2612.72,Net Banking,Delivered,Store
+ORD00056,2024-07-14,2024-07-20,C0115,Customer 115,Male,56,Corporate,Mumbai,Maharashtra,West,P007,Pen Set,Stationery,Writing,4,250.36,90,0.05,951.37,360,591.37,Cash on Delivery,Delivered,Mobile App
+ORD00057,2024-11-08,2024-11-11,C0054,Customer 054,Female,54,Small Business,Bhubaneswar,Odisha,East,P007,Pen Set,Stationery,Writing,5,247.38,90,0.15,1051.37,450,601.37,UPI,Delivered,Online
+ORD00058,2024-07-12,2024-07-14,C0054,Customer 054,Female,54,Small Business,Bhubaneswar,Odisha,East,P012,Monitor,Electronics,Computers,4,15098.24,10800,0.15,51334.02,43200,8134.02,UPI,Delivered,Store
+ORD00059,2025-04-15,2025-04-22,C0132,Customer 132,Female,50,Consumer,Pune,Maharashtra,West,P009,Mixer Grinder,Home Appliances,Kitchen,4,5735.36,3700,0.1,20647.3,14800,5847.3,Credit Card,Delivered,Mobile App
+ORD00060,2024-11-20,2024-11-21,C0143,Customer 143,Male,29,Consumer,Bhubaneswar,Odisha,East,P007,Pen Set,Stationery,Writing,4,257.45,90,0.15,875.33,360,515.33,Cash on Delivery,Delivered,Online
+ORD00061,2024-11-28,2024-11-29,C0065,Customer 065,Male,23,Consumer,Pune,Maharashtra,West,P009,Mixer Grinder,Home Appliances,Kitchen,2,5722.82,3700,0.05,10873.36,7400,3473.36,Cash on Delivery,Delivered,Online
+ORD00062,2024-09-11,2024-09-16,C0094,Customer 094,Female,58,Consumer,Jaipur,Rajasthan,North,P004,Office Chair,Furniture,Chairs,3,8586.51,5600,0.05,24471.55,16800,7671.55,Debit Card,Returned,Store
+ORD00063,2024-09-03,2024-09-06,C0011,Customer 011,Male,53,Consumer,Bhubaneswar,Odisha,East,P003,Headphones,Electronics,Accessories,2,3382.01,2100,0.0,6764.02,4200,2564.02,Credit Card,Delivered,Online
+ORD00064,2025-06-14,2025-06-16,C0004,Customer 004,Female,39,Small Business,Kolkata,West Bengal,East,P012,Monitor,Electronics,Computers,1,15052.5,10800,0.15,12794.62,10800,1994.62,UPI,Delivered,Online
+ORD00065,2024-12-15,2024-12-19,C0147,Customer 147,Male,53,Small Business,Hyderabad,Telangana,South,P003,Headphones,Electronics,Accessories,1,3340.81,2100,0.05,3173.77,2100,1073.77,Debit Card,Delivered,Mobile App
+ORD00066,2025-05-06,2025-05-10,C0037,Customer 037,Male,22,Consumer,Pune,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,5,4113.81,2800,0.05,19540.6,14000,5540.6,UPI,Delivered,Mobile App
+ORD00067,2024-03-17,2024-03-24,C0116,Customer 116,Male,56,Consumer,Bhubaneswar,Odisha,East,P011,Backpack,Fashion,Bags,4,1722.93,950,0.2,5513.38,3800,1713.38,Cash on Delivery,Delivered,Online
+ORD00068,2024-11-06,2024-11-07,C0034,Customer 034,Male,64,Corporate,Bengaluru,Karnataka,South,P007,Pen Set,Stationery,Writing,5,251.06,90,0.1,1129.77,450,679.77,Cash on Delivery,Delivered,Online
+ORD00069,2024-03-18,2024-03-24,C0069,Customer 069,Female,18,Consumer,Bhubaneswar,Odisha,East,P002,Smartphone,Electronics,Mobiles,2,27428.89,21000,0.1,49372.0,42000,7372.0,Debit Card,Delivered,Online
+ORD00070,2024-01-23,2024-01-29,C0017,Customer 017,Female,50,Consumer,Nagpur,Maharashtra,West,P010,Running Shoes,Fashion,Footwear,1,3078.61,1900,0.2,2462.89,1900,562.89,Credit Card,Delivered,Online
+ORD00071,2024-05-09,2024-05-15,C0058,Customer 058,Female,42,Small Business,Delhi,Delhi,North,P004,Office Chair,Furniture,Chairs,4,8457.38,5600,0.05,32138.04,22400,9738.04,UPI,Delivered,Store
+ORD00072,2025-02-23,2025-03-02,C0021,Customer 021,Male,50,Consumer,Chennai,Tamil Nadu,South,P011,Backpack,Fashion,Bags,4,1754.71,950,0.1,6316.96,3800,2516.96,Credit Card,Delivered,Online
+ORD00073,2024-02-24,2024-03-02,C0006,Customer 006,Male,28,Consumer,Chennai,Tamil Nadu,South,P012,Monitor,Electronics,Computers,1,14486.38,10800,0.1,13037.74,10800,2237.74,Net Banking,Delivered,Store
+ORD00074,2024-09-20,2024-09-21,C0124,Customer 124,Male,61,Consumer,Jaipur,Rajasthan,North,P006,Notebook Pack,Stationery,Notebooks,2,449.19,220,0.2,718.7,440,278.7,UPI,Returned,Online
+ORD00075,2025-12-01,2025-12-03,C0056,Customer 056,Male,35,Corporate,Hyderabad,Telangana,South,P007,Pen Set,Stationery,Writing,1,240.47,90,0.0,240.47,90,150.47,Credit Card,Returned,Online
+ORD00076,2024-02-22,2024-02-26,C0138,Customer 138,Female,49,Small Business,Mumbai,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,5,4068.64,2800,0.1,18308.88,14000,4308.88,Debit Card,Cancelled,Mobile App
+ORD00077,2024-09-27,2024-10-01,C0123,Customer 123,Male,55,Consumer,Bhubaneswar,Odisha,East,P009,Mixer Grinder,Home Appliances,Kitchen,5,5511.18,3700,0.2,22044.72,18500,3544.72,UPI,Delivered,Online
+ORD00078,2025-04-25,2025-04-30,C0009,Customer 009,Female,55,Consumer,Delhi,Delhi,North,P010,Running Shoes,Fashion,Footwear,1,3107.83,1900,0.15,2641.66,1900,741.66,Net Banking,Returned,Online
+ORD00079,2025-07-04,2025-07-05,C0044,Customer 044,Female,46,Small Business,Mumbai,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,3,4016.07,2800,0.05,11445.8,8400,3045.8,Cash on Delivery,Delivered,Online
+ORD00080,2025-07-28,2025-08-02,C0066,Customer 066,Male,26,Small Business,Jaipur,Rajasthan,North,P002,Smartphone,Electronics,Mobiles,3,27493.64,21000,0.2,65984.74,63000,2984.74,Credit Card,Delivered,Store
+ORD00081,2025-04-25,2025-04-30,C0046,Customer 046,Male,19,Consumer,Nagpur,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,1,4133.94,2800,0.2,3307.15,2800,507.15,Debit Card,Delivered,Store
+ORD00082,2025-03-02,2025-03-03,C0148,Customer 148,Male,25,Consumer,Chennai,Tamil Nadu,South,P011,Backpack,Fashion,Bags,5,1844.93,950,0.15,7840.95,4750,3090.95,Debit Card,Cancelled,Store
+ORD00083,2024-05-05,2024-05-08,C0113,Customer 113,Male,22,Consumer,Delhi,Delhi,North,P008,Coffee Maker,Home Appliances,Kitchen,2,4300.17,2800,0.05,8170.32,5600,2570.32,Cash on Delivery,Delivered,Store
+ORD00084,2025-03-06,2025-03-10,C0023,Customer 023,Female,44,Consumer,Pune,Maharashtra,West,P009,Mixer Grinder,Home Appliances,Kitchen,4,5682.36,3700,0.05,21592.97,14800,6792.97,Cash on Delivery,Delivered,Online
+ORD00085,2024-07-07,2024-07-08,C0070,Customer 070,Female,50,Consumer,Pune,Maharashtra,West,P006,Notebook Pack,Stationery,Notebooks,5,457.0,220,0.1,2056.5,1100,956.5,UPI,Delivered,Online
+ORD00086,2025-08-10,2025-08-12,C0134,Customer 134,Female,39,Small Business,Bengaluru,Karnataka,South,P004,Office Chair,Furniture,Chairs,1,8284.68,5600,0.15,7041.98,5600,1441.98,Net Banking,Delivered,Online
+ORD00087,2025-07-13,2025-07-14,C0131,Customer 131,Female,48,Consumer,Kolkata,West Bengal,East,P004,Office Chair,Furniture,Chairs,2,8848.78,5600,0.1,15927.8,11200,4727.8,Credit Card,Delivered,Store
+ORD00088,2025-07-15,2025-07-22,C0082,Customer 082,Male,43,Small Business,Bengaluru,Karnataka,South,P009,Mixer Grinder,Home Appliances,Kitchen,3,5670.27,3700,0.05,16160.27,11100,5060.27,Net Banking,Delivered,Mobile App
+ORD00089,2024-11-17,2024-11-22,C0078,Customer 078,Male,38,Consumer,Jaipur,Rajasthan,North,P005,Desk,Furniture,Tables,3,12450.13,8200,0.05,35482.87,24600,10882.87,UPI,Delivered,Online
+ORD00090,2025-09-10,2025-09-16,C0027,Customer 027,Male,44,Corporate,Mumbai,Maharashtra,West,P012,Monitor,Electronics,Computers,2,14485.25,10800,0.1,26073.45,21600,4473.45,Credit Card,Delivered,Online
+ORD00091,2024-10-21,2024-10-28,C0122,Customer 122,Male,22,Consumer,Jaipur,Rajasthan,North,P003,Headphones,Electronics,Accessories,5,3667.37,2100,0.15,15586.32,10500,5086.32,Cash on Delivery,Delivered,Mobile App
+ORD00092,2024-03-17,2024-03-21,C0035,Customer 035,Male,30,Corporate,Chennai,Tamil Nadu,South,P010,Running Shoes,Fashion,Footwear,4,3246.34,1900,0.0,12985.36,7600,5385.36,Debit Card,Delivered,Online
+ORD00093,2024-09-21,2024-09-24,C0070,Customer 070,Female,50,Consumer,Pune,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,2,4351.44,2800,0.15,7397.45,5600,1797.45,Credit Card,Delivered,Online
+ORD00094,2024-11-27,2024-12-03,C0006,Customer 006,Male,28,Consumer,Chennai,Tamil Nadu,South,P005,Desk,Furniture,Tables,1,12329.2,8200,0.0,12329.2,8200,4129.2,Cash on Delivery,Delivered,Online
+ORD00095,2024-07-28,2024-07-30,C0068,Customer 068,Male,64,Consumer,Bengaluru,Karnataka,South,P012,Monitor,Electronics,Computers,5,14673.52,10800,0.05,69699.22,54000,15699.22,UPI,Returned,Mobile App
+ORD00096,2025-11-16,2025-11-17,C0095,Customer 095,Female,29,Consumer,Kolkata,West Bengal,East,P001,Laptop,Electronics,Computers,3,67501.52,52000,0.05,192379.33,156000,36379.33,Net Banking,Delivered,Online
+ORD00097,2025-02-24,2025-02-26,C0107,Customer 107,Male,32,Small Business,Nagpur,Maharashtra,West,P010,Running Shoes,Fashion,Footwear,1,3200.25,1900,0.1,2880.22,1900,980.22,Debit Card,Delivered,Store
+ORD00098,2024-01-18,2024-01-25,C0001,Customer 001,Female,55,Small Business,Pune,Maharashtra,West,P012,Monitor,Electronics,Computers,1,14830.37,10800,0.0,14830.37,10800,4030.37,Debit Card,Cancelled,Online
+ORD00099,2024-05-09,2024-05-12,C0045,Customer 045,Female,45,Consumer,Bhubaneswar,Odisha,East,P006,Notebook Pack,Stationery,Notebooks,2,443.4,220,0.1,798.12,440,358.12,UPI,Delivered,Mobile App
+ORD00100,2025-11-14,2025-11-17,C0136,Customer 136,Female,60,Corporate,Pune,Maharashtra,West,P010,Running Shoes,Fashion,Footwear,2,3296.44,1900,0.1,5933.59,3800,2133.59,Credit Card,Delivered,Mobile App
+ORD00101,2025-02-20,2025-02-27,C0041,Customer 041,Male,46,Consumer,Mumbai,Maharashtra,West,P002,Smartphone,Electronics,Mobiles,5,28094.75,21000,0.0,140473.75,105000,35473.75,UPI,Delivered,Online
+ORD00102,2024-03-04,2024-03-08,C0035,Customer 035,Male,30,Corporate,Chennai,Tamil Nadu,South,P001,Laptop,Electronics,Computers,5,65989.67,52000,0.0,329948.35,260000,69948.35,Net Banking,Delivered,Online
+ORD00103,2024-02-17,2024-02-24,C0004,Customer 004,Female,39,Small Business,Kolkata,West Bengal,East,P002,Smartphone,Electronics,Mobiles,2,28893.76,21000,0.1,52008.77,42000,10008.77,Cash on Delivery,Delivered,Online
+ORD00104,2025-03-04,2025-03-06,C0082,Customer 082,Male,43,Small Business,Bengaluru,Karnataka,South,P009,Mixer Grinder,Home Appliances,Kitchen,2,5740.15,3700,0.1,10332.27,7400,2932.27,Net Banking,Delivered,Online
+ORD00105,2025-04-01,2025-04-03,C0062,Customer 062,Male,33,Corporate,Chennai,Tamil Nadu,South,P003,Headphones,Electronics,Accessories,4,3355.09,2100,0.0,13420.36,8400,5020.36,Net Banking,Delivered,Online
+ORD00106,2024-02-14,2024-02-17,C0007,Customer 007,Male,57,Corporate,Kolkata,West Bengal,East,P010,Running Shoes,Fashion,Footwear,4,3249.13,1900,0.0,12996.52,7600,5396.52,Cash on Delivery,Delivered,Online
+ORD00107,2025-11-26,2025-12-03,C0028,Customer 028,Male,37,Consumer,Chennai,Tamil Nadu,South,P011,Backpack,Fashion,Bags,5,1749.74,950,0.0,8748.7,4750,3998.7,Cash on Delivery,Delivered,Online
+ORD00108,2024-01-05,2024-01-09,C0038,Customer 038,Female,27,Consumer,Jaipur,Rajasthan,North,P009,Mixer Grinder,Home Appliances,Kitchen,4,5717.9,3700,0.15,19440.86,14800,4640.86,Debit Card,Delivered,Online
+ORD00109,2024-09-28,2024-10-02,C0140,Customer 140,Female,55,Small Business,Kolkata,West Bengal,East,P008,Coffee Maker,Home Appliances,Kitchen,4,4308.32,2800,0.05,16371.62,11200,5171.62,Credit Card,Delivered,Store
+ORD00110,2025-07-04,2025-07-06,C0024,Customer 024,Female,38,Consumer,Bengaluru,Karnataka,South,P005,Desk,Furniture,Tables,1,12076.91,8200,0.05,11473.06,8200,3273.06,Debit Card,Delivered,Online
+ORD00111,2024-01-07,2024-01-09,C0055,Customer 055,Female,29,Consumer,Bhubaneswar,Odisha,East,P001,Laptop,Electronics,Computers,3,62867.74,52000,0.1,169742.9,156000,13742.9,Cash on Delivery,Delivered,Store
+ORD00112,2025-09-05,2025-09-12,C0125,Customer 125,Female,35,Consumer,Jaipur,Rajasthan,North,P006,Notebook Pack,Stationery,Notebooks,3,453.86,220,0.0,1361.58,660,701.58,UPI,Delivered,Store
+ORD00113,2025-10-13,2025-10-14,C0005,Customer 005,Male,48,Consumer,Jaipur,Rajasthan,North,P003,Headphones,Electronics,Accessories,3,3386.65,2100,0.05,9651.95,6300,3351.95,Credit Card,Delivered,Mobile App
+ORD00114,2024-09-07,2024-09-10,C0028,Customer 028,Male,37,Consumer,Chennai,Tamil Nadu,South,P004,Office Chair,Furniture,Chairs,2,8300.09,5600,0.05,15770.17,11200,4570.17,UPI,Delivered,Online
+ORD00115,2024-01-24,2024-01-31,C0121,Customer 121,Female,62,Consumer,Mumbai,Maharashtra,West,P011,Backpack,Fashion,Bags,4,1730.76,950,0.0,6923.04,3800,3123.04,UPI,Delivered,Online
+ORD00116,2025-12-03,2025-12-09,C0030,Customer 030,Female,40,Consumer,Delhi,Delhi,North,P011,Backpack,Fashion,Bags,1,1889.4,950,0.1,1700.46,950,750.46,Cash on Delivery,Delivered,Online
+ORD00117,2024-12-07,2024-12-14,C0010,Customer 010,Female,20,Corporate,Chennai,Tamil Nadu,South,P004,Office Chair,Furniture,Chairs,1,8219.79,5600,0.15,6986.82,5600,1386.82,Debit Card,Cancelled,Store
+ORD00118,2024-07-30,2024-08-06,C0080,Customer 080,Female,55,Consumer,Delhi,Delhi,North,P006,Notebook Pack,Stationery,Notebooks,5,453.81,220,0.05,2155.6,1100,1055.6,Credit Card,Delivered,Online
+ORD00119,2025-12-17,2025-12-18,C0033,Customer 033,Female,35,Consumer,Delhi,Delhi,North,P003,Headphones,Electronics,Accessories,4,3450.54,2100,0.1,12421.94,8400,4021.94,Cash on Delivery,Delivered,Online
+ORD00120,2024-10-03,2024-10-10,C0121,Customer 121,Female,62,Consumer,Mumbai,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,5,4128.29,2800,0.05,19609.38,14000,5609.38,Cash on Delivery,Delivered,Store
+ORD00121,2024-07-31,2024-08-05,C0058,Customer 058,Female,42,Small Business,Delhi,Delhi,North,P006,Notebook Pack,Stationery,Notebooks,2,443.06,220,0.05,841.81,440,401.81,Debit Card,Delivered,Online
+ORD00122,2024-12-31,2025-01-06,C0046,Customer 046,Male,19,Consumer,Nagpur,Maharashtra,West,P002,Smartphone,Electronics,Mobiles,5,28175.48,21000,0.0,140877.4,105000,35877.4,Credit Card,Delivered,Online
+ORD00123,2025-12-09,2025-12-16,C0079,Customer 079,Male,62,Consumer,Mumbai,Maharashtra,West,P010,Running Shoes,Fashion,Footwear,1,3056.82,1900,0.1,2751.14,1900,851.14,Debit Card,Returned,Online
+ORD00124,2025-11-03,2025-11-08,C0016,Customer 016,Female,56,Consumer,Chennai,Tamil Nadu,South,P012,Monitor,Electronics,Computers,5,14761.61,10800,0.0,73808.05,54000,19808.05,UPI,Delivered,Online
+ORD00125,2024-04-20,2024-04-26,C0051,Customer 051,Male,57,Consumer,Bengaluru,Karnataka,South,P009,Mixer Grinder,Home Appliances,Kitchen,2,5323.06,3700,0.05,10113.81,7400,2713.81,Debit Card,Delivered,Online
+ORD00126,2025-12-22,2025-12-25,C0133,Customer 133,Female,57,Consumer,Jaipur,Rajasthan,North,P011,Backpack,Fashion,Bags,5,1738.91,950,0.05,8259.82,4750,3509.82,Debit Card,Delivered,Store
+ORD00127,2024-06-24,2024-07-01,C0033,Customer 033,Female,35,Consumer,Delhi,Delhi,North,P007,Pen Set,Stationery,Writing,1,242.19,90,0.15,205.86,90,115.86,Cash on Delivery,Delivered,Mobile App
+ORD00128,2024-03-26,2024-03-27,C0087,Customer 087,Male,21,Consumer,Kolkata,West Bengal,East,P005,Desk,Furniture,Tables,2,12077.27,8200,0.05,22946.81,16400,6546.81,Cash on Delivery,Cancelled,Store
+ORD00129,2025-11-13,2025-11-16,C0137,Customer 137,Other,23,Corporate,Pune,Maharashtra,West,P006,Notebook Pack,Stationery,Notebooks,1,463.26,220,0.0,463.26,220,243.26,Debit Card,Delivered,Online
+ORD00130,2025-06-17,2025-06-24,C0106,Customer 106,Female,33,Corporate,Jaipur,Rajasthan,North,P004,Office Chair,Furniture,Chairs,1,8469.12,5600,0.1,7622.21,5600,2022.21,UPI,Delivered,Online
+ORD00131,2024-03-23,2024-03-26,C0094,Customer 094,Female,58,Consumer,Jaipur,Rajasthan,North,P009,Mixer Grinder,Home Appliances,Kitchen,4,5578.57,3700,0.0,22314.28,14800,7514.28,Net Banking,Delivered,Online
+ORD00132,2025-02-23,2025-02-25,C0068,Customer 068,Male,64,Consumer,Bengaluru,Karnataka,South,P002,Smartphone,Electronics,Mobiles,3,29252.5,21000,0.0,87757.5,63000,24757.5,Credit Card,Delivered,Mobile App
+ORD00133,2024-06-27,2024-06-28,C0063,Customer 063,Female,35,Corporate,Chennai,Tamil Nadu,South,P012,Monitor,Electronics,Computers,3,14694.64,10800,0.15,37471.33,32400,5071.33,Net Banking,Delivered,Online
+ORD00134,2024-05-29,2024-06-02,C0055,Customer 055,Female,29,Consumer,Bhubaneswar,Odisha,East,P001,Laptop,Electronics,Computers,2,62012.59,52000,0.2,99220.14,104000,-4779.86,Cash on Delivery,Delivered,Online
+ORD00135,2024-10-10,2024-10-11,C0079,Customer 079,Male,62,Consumer,Mumbai,Maharashtra,West,P011,Backpack,Fashion,Bags,2,1731.15,950,0.15,2942.95,1900,1042.95,Cash on Delivery,Delivered,Mobile App
+ORD00136,2025-06-11,2025-06-15,C0141,Customer 141,Female,49,Consumer,Nagpur,Maharashtra,West,P002,Smartphone,Electronics,Mobiles,1,27712.25,21000,0.1,24941.03,21000,3941.03,Cash on Delivery,Delivered,Online
+ORD00137,2024-07-29,2024-08-01,C0026,Customer 026,Female,31,Corporate,Kolkata,West Bengal,East,P012,Monitor,Electronics,Computers,4,15173.34,10800,0.05,57658.69,43200,14458.69,UPI,Delivered,Mobile App
+ORD00138,2025-01-29,2025-02-04,C0020,Customer 020,Female,45,Consumer,Hyderabad,Telangana,South,P009,Mixer Grinder,Home Appliances,Kitchen,1,5848.29,3700,0.15,4971.05,3700,1271.05,Cash on Delivery,Delivered,Mobile App
+ORD00139,2024-10-10,2024-10-14,C0046,Customer 046,Male,19,Consumer,Nagpur,Maharashtra,West,P007,Pen Set,Stationery,Writing,5,255.12,90,0.2,1020.48,450,570.48,Cash on Delivery,Delivered,Store
+ORD00140,2024-07-23,2024-07-26,C0130,Customer 130,Female,63,Small Business,Kolkata,West Bengal,East,P005,Desk,Furniture,Tables,1,11492.92,8200,0.0,11492.92,8200,3292.92,Credit Card,Delivered,Online
+ORD00141,2025-09-01,2025-09-06,C0030,Customer 030,Female,40,Consumer,Delhi,Delhi,North,P012,Monitor,Electronics,Computers,1,14073.44,10800,0.0,14073.44,10800,3273.44,UPI,Cancelled,Online
+ORD00142,2025-04-29,2025-05-06,C0058,Customer 058,Female,42,Small Business,Delhi,Delhi,North,P007,Pen Set,Stationery,Writing,5,238.73,90,0.0,1193.65,450,743.65,Cash on Delivery,Delivered,Online
+ORD00143,2024-04-18,2024-04-22,C0023,Customer 023,Female,44,Consumer,Pune,Maharashtra,West,P003,Headphones,Electronics,Accessories,2,3544.1,2100,0.1,6379.38,4200,2179.38,Cash on Delivery,Delivered,Mobile App
+ORD00144,2025-04-20,2025-04-27,C0130,Customer 130,Female,63,Small Business,Kolkata,West Bengal,East,P008,Coffee Maker,Home Appliances,Kitchen,4,4028.04,2800,0.05,15306.55,11200,4106.55,Cash on Delivery,Delivered,Online
+ORD00145,2025-09-12,2025-09-15,C0094,Customer 094,Female,58,Consumer,Jaipur,Rajasthan,North,P012,Monitor,Electronics,Computers,2,14040.07,10800,0.1,25272.13,21600,3672.13,Net Banking,Delivered,Store
+ORD00146,2024-04-28,2024-05-02,C0027,Customer 027,Male,44,Corporate,Mumbai,Maharashtra,West,P009,Mixer Grinder,Home Appliances,Kitchen,5,5414.57,3700,0.1,24365.56,18500,5865.56,Credit Card,Returned,Online
+ORD00147,2025-03-05,2025-03-09,C0124,Customer 124,Male,61,Consumer,Jaipur,Rajasthan,North,P002,Smartphone,Electronics,Mobiles,3,27822.67,21000,0.1,75121.21,63000,12121.21,Debit Card,Cancelled,Store
+ORD00148,2025-11-03,2025-11-06,C0077,Customer 077,Female,48,Consumer,Mumbai,Maharashtra,West,P006,Notebook Pack,Stationery,Notebooks,5,437.76,220,0.1,1969.92,1100,869.92,UPI,Delivered,Online
+ORD00149,2024-01-13,2024-01-17,C0090,Customer 090,Female,25,Consumer,Hyderabad,Telangana,South,P012,Monitor,Electronics,Computers,3,13862.48,10800,0.05,39508.07,32400,7108.07,Cash on Delivery,Delivered,Store
+ORD00150,2025-10-21,2025-10-24,C0113,Customer 113,Male,22,Consumer,Delhi,Delhi,North,P010,Running Shoes,Fashion,Footwear,3,3241.94,1900,0.15,8266.95,5700,2566.95,Net Banking,Delivered,Store
+ORD00151,2025-11-09,2025-11-16,C0117,Customer 117,Female,46,Consumer,Jaipur,Rajasthan,North,P009,Mixer Grinder,Home Appliances,Kitchen,4,5774.79,3700,0.05,21944.2,14800,7144.2,Credit Card,Delivered,Store
+ORD00152,2025-01-23,2025-01-25,C0074,Customer 074,Female,37,Consumer,Pune,Maharashtra,West,P006,Notebook Pack,Stationery,Notebooks,3,436.44,220,0.0,1309.32,660,649.32,Net Banking,Delivered,Store
+ORD00153,2025-06-18,2025-06-20,C0034,Customer 034,Male,64,Corporate,Bengaluru,Karnataka,South,P011,Backpack,Fashion,Bags,3,1737.8,950,0.2,4170.72,2850,1320.72,UPI,Delivered,Online
+ORD00154,2024-05-18,2024-05-25,C0050,Customer 050,Female,42,Consumer,Hyderabad,Telangana,South,P007,Pen Set,Stationery,Writing,4,241.88,90,0.1,870.77,360,510.77,Net Banking,Delivered,Store
+ORD00155,2024-10-11,2024-10-13,C0121,Customer 121,Female,62,Consumer,Mumbai,Maharashtra,West,P002,Smartphone,Electronics,Mobiles,2,28140.67,21000,0.0,56281.34,42000,14281.34,Credit Card,Delivered,Online
+ORD00156,2024-06-24,2024-06-30,C0064,Customer 064,Male,30,Consumer,Bengaluru,Karnataka,South,P006,Notebook Pack,Stationery,Notebooks,3,447.67,220,0.15,1141.56,660,481.56,Net Banking,Delivered,Online
+ORD00157,2024-05-12,2024-05-14,C0051,Customer 051,Male,57,Consumer,Bengaluru,Karnataka,South,P005,Desk,Furniture,Tables,2,11689.11,8200,0.05,22209.31,16400,5809.31,Debit Card,Delivered,Online
+ORD00158,2024-09-23,2024-09-24,C0028,Customer 028,Male,37,Consumer,Chennai,Tamil Nadu,South,P004,Office Chair,Furniture,Chairs,1,8388.88,5600,0.05,7969.44,5600,2369.44,Debit Card,Delivered,Mobile App
+ORD00159,2024-09-23,2024-09-27,C0009,Customer 009,Female,55,Consumer,Delhi,Delhi,North,P012,Monitor,Electronics,Computers,4,15223.3,10800,0.15,51759.22,43200,8559.22,Net Banking,Delivered,Mobile App
+ORD00160,2025-01-03,2025-01-09,C0125,Customer 125,Female,35,Consumer,Jaipur,Rajasthan,North,P011,Backpack,Fashion,Bags,2,1712.84,950,0.0,3425.68,1900,1525.68,Debit Card,Delivered,Store
+ORD00161,2024-11-25,2024-11-29,C0074,Customer 074,Female,37,Consumer,Pune,Maharashtra,West,P005,Desk,Furniture,Tables,4,11530.39,8200,0.15,39203.33,32800,6403.33,Debit Card,Delivered,Mobile App
+ORD00162,2025-07-16,2025-07-23,C0011,Customer 011,Male,53,Consumer,Bhubaneswar,Odisha,East,P011,Backpack,Fashion,Bags,4,1766.58,950,0.15,6006.37,3800,2206.37,Cash on Delivery,Delivered,Online
+ORD00163,2025-04-04,2025-04-11,C0124,Customer 124,Male,61,Consumer,Jaipur,Rajasthan,North,P008,Coffee Maker,Home Appliances,Kitchen,3,4114.45,2800,0.1,11109.01,8400,2709.01,Credit Card,Delivered,Online
+ORD00164,2025-04-04,2025-04-11,C0113,Customer 113,Male,22,Consumer,Delhi,Delhi,North,P001,Laptop,Electronics,Computers,4,66178.64,52000,0.15,225007.38,208000,17007.38,Debit Card,Delivered,Online
+ORD00165,2025-12-15,2025-12-17,C0034,Customer 034,Male,64,Corporate,Bengaluru,Karnataka,South,P010,Running Shoes,Fashion,Footwear,5,3256.87,1900,0.0,16284.35,9500,6784.35,Cash on Delivery,Delivered,Online
+ORD00166,2024-09-06,2024-09-13,C0145,Customer 145,Male,51,Consumer,Kolkata,West Bengal,East,P004,Office Chair,Furniture,Chairs,3,8442.64,5600,0.05,24061.52,16800,7261.52,Credit Card,Delivered,Mobile App
+ORD00167,2025-02-26,2025-03-01,C0092,Customer 092,Male,46,Consumer,Chennai,Tamil Nadu,South,P010,Running Shoes,Fashion,Footwear,4,3041.38,1900,0.0,12165.52,7600,4565.52,Cash on Delivery,Delivered,Mobile App
+ORD00168,2024-06-01,2024-06-03,C0133,Customer 133,Female,57,Consumer,Jaipur,Rajasthan,North,P001,Laptop,Electronics,Computers,5,62328.77,52000,0.15,264897.27,260000,4897.27,Debit Card,Delivered,Store
+ORD00169,2024-06-21,2024-06-23,C0024,Customer 024,Female,38,Consumer,Bengaluru,Karnataka,South,P005,Desk,Furniture,Tables,1,11975.3,8200,0.05,11376.53,8200,3176.53,UPI,Delivered,Store
+ORD00170,2024-04-08,2024-04-15,C0111,Customer 111,Female,53,Corporate,Mumbai,Maharashtra,West,P009,Mixer Grinder,Home Appliances,Kitchen,1,5837.07,3700,0.05,5545.22,3700,1845.22,Debit Card,Delivered,Store
+ORD00171,2025-12-08,2025-12-09,C0014,Customer 014,Female,50,Corporate,Hyderabad,Telangana,South,P010,Running Shoes,Fashion,Footwear,3,3099.32,1900,0.0,9297.96,5700,3597.96,Debit Card,Delivered,Online
+ORD00172,2024-06-03,2024-06-10,C0029,Customer 029,Female,19,Corporate,Bengaluru,Karnataka,South,P010,Running Shoes,Fashion,Footwear,3,3127.72,1900,0.05,8914.0,5700,3214.0,Cash on Delivery,Delivered,Online
+ORD00173,2025-01-09,2025-01-12,C0004,Customer 004,Female,39,Small Business,Kolkata,West Bengal,East,P012,Monitor,Electronics,Computers,5,14353.83,10800,0.15,61003.78,54000,7003.78,Credit Card,Delivered,Online
+ORD00174,2024-11-12,2024-11-18,C0118,Customer 118,Male,26,Consumer,Mumbai,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,1,4347.42,2800,0.2,3477.94,2800,677.94,Credit Card,Delivered,Online
+ORD00175,2025-09-18,2025-09-25,C0079,Customer 079,Male,62,Consumer,Mumbai,Maharashtra,West,P001,Laptop,Electronics,Computers,3,66689.78,52000,0.1,180062.41,156000,24062.41,Credit Card,Delivered,Mobile App
+ORD00176,2024-03-18,2024-03-24,C0024,Customer 024,Female,38,Consumer,Bengaluru,Karnataka,South,P012,Monitor,Electronics,Computers,5,14539.81,10800,0.15,61794.19,54000,7794.19,Debit Card,Delivered,Mobile App
+ORD00177,2025-03-29,2025-04-01,C0025,Customer 025,Female,58,Consumer,Bhubaneswar,Odisha,East,P009,Mixer Grinder,Home Appliances,Kitchen,3,5601.61,3700,0.0,16804.83,11100,5704.83,UPI,Delivered,Store
+ORD00178,2025-08-30,2025-09-05,C0129,Customer 129,Other,36,Corporate,Mumbai,Maharashtra,West,P005,Desk,Furniture,Tables,5,12283.83,8200,0.0,61419.15,41000,20419.15,Cash on Delivery,Delivered,Store
+ORD00179,2024-09-02,2024-09-08,C0120,Customer 120,Male,56,Consumer,Bhubaneswar,Odisha,East,P003,Headphones,Electronics,Accessories,3,3646.25,2100,0.1,9844.88,6300,3544.88,Cash on Delivery,Cancelled,Online
+ORD00180,2025-04-26,2025-04-30,C0054,Customer 054,Female,54,Small Business,Bhubaneswar,Odisha,East,P008,Coffee Maker,Home Appliances,Kitchen,1,4163.2,2800,0.0,4163.2,2800,1363.2,Cash on Delivery,Delivered,Online
+ORD00181,2025-03-14,2025-03-17,C0078,Customer 078,Male,38,Consumer,Jaipur,Rajasthan,North,P010,Running Shoes,Fashion,Footwear,4,3136.42,1900,0.15,10663.83,7600,3063.83,Cash on Delivery,Delivered,Online
+ORD00182,2024-08-02,2024-08-07,C0036,Customer 036,Female,52,Consumer,Nagpur,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,5,4082.47,2800,0.0,20412.35,14000,6412.35,Cash on Delivery,Delivered,Store
+ORD00183,2024-12-12,2024-12-13,C0091,Customer 091,Female,20,Consumer,Jaipur,Rajasthan,North,P006,Notebook Pack,Stationery,Notebooks,3,428.89,220,0.15,1093.67,660,433.67,Credit Card,Delivered,Mobile App
+ORD00184,2024-09-19,2024-09-25,C0131,Customer 131,Female,48,Consumer,Kolkata,West Bengal,East,P001,Laptop,Electronics,Computers,3,66599.44,52000,0.15,169828.57,156000,13828.57,Credit Card,Delivered,Online
+ORD00185,2024-10-25,2024-10-31,C0083,Customer 083,Female,46,Consumer,Jaipur,Rajasthan,North,P007,Pen Set,Stationery,Writing,4,238.18,90,0.0,952.72,360,592.72,Credit Card,Returned,Store
+ORD00186,2024-09-28,2024-10-04,C0017,Customer 017,Female,50,Consumer,Nagpur,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,5,4178.8,2800,0.05,19849.3,14000,5849.3,Debit Card,Delivered,Online
+ORD00187,2025-09-03,2025-09-09,C0003,Customer 003,Male,54,Consumer,Jaipur,Rajasthan,North,P011,Backpack,Fashion,Bags,1,1735.38,950,0.1,1561.84,950,611.84,Credit Card,Cancelled,Mobile App
+ORD00188,2025-08-25,2025-08-28,C0102,Customer 102,Male,42,Consumer,Bengaluru,Karnataka,South,P012,Monitor,Electronics,Computers,5,13905.5,10800,0.0,69527.5,54000,15527.5,UPI,Delivered,Online
+ORD00189,2024-03-05,2024-03-06,C0010,Customer 010,Female,20,Corporate,Chennai,Tamil Nadu,South,P012,Monitor,Electronics,Computers,1,14616.35,10800,0.15,12423.9,10800,1623.9,UPI,Delivered,Store
+ORD00190,2024-08-12,2024-08-17,C0062,Customer 062,Male,33,Corporate,Chennai,Tamil Nadu,South,P011,Backpack,Fashion,Bags,3,1790.53,950,0.1,4834.43,2850,1984.43,Debit Card,Delivered,Store
+ORD00191,2024-11-03,2024-11-09,C0011,Customer 011,Male,53,Consumer,Bhubaneswar,Odisha,East,P003,Headphones,Electronics,Accessories,4,3411.22,2100,0.0,13644.88,8400,5244.88,Credit Card,Delivered,Online
+ORD00192,2025-04-16,2025-04-22,C0143,Customer 143,Male,29,Consumer,Bhubaneswar,Odisha,East,P009,Mixer Grinder,Home Appliances,Kitchen,5,5492.29,3700,0.15,23342.23,18500,4842.23,UPI,Delivered,Store
+ORD00193,2024-03-22,2024-03-25,C0098,Customer 098,Male,20,Consumer,Mumbai,Maharashtra,West,P011,Backpack,Fashion,Bags,5,1809.77,950,0.05,8596.41,4750,3846.41,Debit Card,Delivered,Store
+ORD00194,2025-11-06,2025-11-07,C0024,Customer 024,Female,38,Consumer,Bengaluru,Karnataka,South,P008,Coffee Maker,Home Appliances,Kitchen,2,4276.69,2800,0.1,7698.04,5600,2098.04,Net Banking,Delivered,Online
+ORD00195,2024-11-13,2024-11-14,C0008,Customer 008,Other,35,Small Business,Jaipur,Rajasthan,North,P005,Desk,Furniture,Tables,5,12291.49,8200,0.05,58384.58,41000,17384.58,Credit Card,Delivered,Mobile App
+ORD00196,2024-01-28,2024-02-03,C0070,Customer 070,Female,50,Consumer,Pune,Maharashtra,West,P007,Pen Set,Stationery,Writing,5,252.99,90,0.05,1201.7,450,751.7,Debit Card,Returned,Store
+ORD00197,2025-04-13,2025-04-18,C0144,Customer 144,Male,56,Corporate,Delhi,Delhi,North,P007,Pen Set,Stationery,Writing,5,250.39,90,0.0,1251.95,450,801.95,Net Banking,Delivered,Mobile App
+ORD00198,2025-02-10,2025-02-14,C0051,Customer 051,Male,57,Consumer,Bengaluru,Karnataka,South,P006,Notebook Pack,Stationery,Notebooks,5,435.64,220,0.05,2069.29,1100,969.29,Cash on Delivery,Delivered,Online
+ORD00199,2025-04-16,2025-04-20,C0089,Customer 089,Female,62,Consumer,Bhubaneswar,Odisha,East,P001,Laptop,Electronics,Computers,2,61958.97,52000,0.1,111526.15,104000,7526.15,Net Banking,Delivered,Online
+ORD00200,2025-12-06,2025-12-08,C0016,Customer 016,Female,56,Consumer,Chennai,Tamil Nadu,South,P012,Monitor,Electronics,Computers,3,14705.26,10800,0.05,41909.99,32400,9509.99,Net Banking,Delivered,Mobile App
+ORD00201,2024-07-01,2024-07-08,C0023,Customer 023,Female,44,Consumer,Pune,Maharashtra,West,P003,Headphones,Electronics,Accessories,5,3622.41,2100,0.15,15395.24,10500,4895.24,Debit Card,Cancelled,Online
+ORD00202,2024-09-12,2024-09-14,C0109,Customer 109,Male,58,Corporate,Bhubaneswar,Odisha,East,P004,Office Chair,Furniture,Chairs,4,8919.49,5600,0.1,32110.16,22400,9710.16,Credit Card,Cancelled,Store
+ORD00203,2025-06-10,2025-06-17,C0052,Customer 052,Female,44,Corporate,Bengaluru,Karnataka,South,P008,Coffee Maker,Home Appliances,Kitchen,3,4211.99,2800,0.0,12635.97,8400,4235.97,Cash on Delivery,Delivered,Online
+ORD00204,2024-06-25,2024-07-02,C0141,Customer 141,Female,49,Consumer,Nagpur,Maharashtra,West,P006,Notebook Pack,Stationery,Notebooks,3,463.43,220,0.2,1112.23,660,452.23,Cash on Delivery,Delivered,Online
+ORD00205,2024-02-28,2024-03-03,C0096,Customer 096,Female,37,Consumer,Bhubaneswar,Odisha,East,P007,Pen Set,Stationery,Writing,1,247.71,90,0.1,222.94,90,132.94,Debit Card,Delivered,Online
+ORD00206,2025-01-20,2025-01-21,C0064,Customer 064,Male,30,Consumer,Bengaluru,Karnataka,South,P004,Office Chair,Furniture,Chairs,3,8454.34,5600,0.15,21558.57,16800,4758.57,UPI,Delivered,Mobile App
+ORD00207,2024-05-09,2024-05-10,C0148,Customer 148,Male,25,Consumer,Chennai,Tamil Nadu,South,P007,Pen Set,Stationery,Writing,5,253.9,90,0.0,1269.5,450,819.5,Credit Card,Delivered,Online
+ORD00208,2025-11-04,2025-11-09,C0002,Customer 002,Female,51,Small Business,Pune,Maharashtra,West,P001,Laptop,Electronics,Computers,5,62760.08,52000,0.15,266730.34,260000,6730.34,UPI,Delivered,Online
+ORD00209,2024-10-06,2024-10-07,C0102,Customer 102,Male,42,Consumer,Bengaluru,Karnataka,South,P006,Notebook Pack,Stationery,Notebooks,3,428.0,220,0.15,1091.4,660,431.4,Cash on Delivery,Delivered,Mobile App
+ORD00210,2025-05-12,2025-05-14,C0051,Customer 051,Male,57,Consumer,Bengaluru,Karnataka,South,P007,Pen Set,Stationery,Writing,5,255.62,90,0.1,1150.29,450,700.29,Credit Card,Delivered,Mobile App
+ORD00211,2025-02-12,2025-02-15,C0131,Customer 131,Female,48,Consumer,Kolkata,West Bengal,East,P006,Notebook Pack,Stationery,Notebooks,5,437.6,220,0.05,2078.6,1100,978.6,Debit Card,Delivered,Online
+ORD00212,2024-09-19,2024-09-20,C0073,Customer 073,Female,24,Small Business,Kolkata,West Bengal,East,P009,Mixer Grinder,Home Appliances,Kitchen,2,5661.83,3700,0.1,10191.29,7400,2791.29,Debit Card,Delivered,Mobile App
+ORD00213,2024-02-03,2024-02-04,C0034,Customer 034,Male,64,Corporate,Bengaluru,Karnataka,South,P009,Mixer Grinder,Home Appliances,Kitchen,5,5457.52,3700,0.1,24558.84,18500,6058.84,Debit Card,Delivered,Online
+ORD00214,2024-04-28,2024-05-01,C0087,Customer 087,Male,21,Consumer,Kolkata,West Bengal,East,P006,Notebook Pack,Stationery,Notebooks,1,469.16,220,0.15,398.79,220,178.79,UPI,Delivered,Mobile App
+ORD00215,2024-08-09,2024-08-16,C0080,Customer 080,Female,55,Consumer,Delhi,Delhi,North,P001,Laptop,Electronics,Computers,3,66709.63,52000,0.0,200128.89,156000,44128.89,Cash on Delivery,Cancelled,Mobile App
+ORD00216,2024-05-19,2024-05-23,C0035,Customer 035,Male,30,Corporate,Chennai,Tamil Nadu,South,P012,Monitor,Electronics,Computers,4,14665.05,10800,0.15,49861.17,43200,6661.17,UPI,Delivered,Online
+ORD00217,2025-01-01,2025-01-03,C0096,Customer 096,Female,37,Consumer,Bhubaneswar,Odisha,East,P007,Pen Set,Stationery,Writing,4,255.74,90,0.0,1022.96,360,662.96,Net Banking,Delivered,Store
+ORD00218,2025-02-01,2025-02-04,C0109,Customer 109,Male,58,Corporate,Bhubaneswar,Odisha,East,P007,Pen Set,Stationery,Writing,5,246.72,90,0.1,1110.24,450,660.24,Cash on Delivery,Delivered,Online
+ORD00219,2025-03-08,2025-03-15,C0110,Customer 110,Male,43,Consumer,Hyderabad,Telangana,South,P006,Notebook Pack,Stationery,Notebooks,3,466.18,220,0.0,1398.54,660,738.54,Net Banking,Delivered,Mobile App
+ORD00220,2025-03-06,2025-03-11,C0118,Customer 118,Male,26,Consumer,Mumbai,Maharashtra,West,P003,Headphones,Electronics,Accessories,3,3567.52,2100,0.05,10167.43,6300,3867.43,Cash on Delivery,Cancelled,Online
+ORD00221,2025-05-04,2025-05-09,C0068,Customer 068,Male,64,Consumer,Bengaluru,Karnataka,South,P002,Smartphone,Electronics,Mobiles,5,27930.86,21000,0.0,139654.3,105000,34654.3,Credit Card,Delivered,Online
+ORD00222,2024-01-19,2024-01-25,C0077,Customer 077,Female,48,Consumer,Mumbai,Maharashtra,West,P005,Desk,Furniture,Tables,4,11935.67,8200,0.15,40581.28,32800,7781.28,Debit Card,Returned,Store
+ORD00223,2024-09-14,2024-09-21,C0029,Customer 029,Female,19,Corporate,Bengaluru,Karnataka,South,P002,Smartphone,Electronics,Mobiles,4,27027.53,21000,0.0,108110.12,84000,24110.12,Debit Card,Delivered,Online
+ORD00224,2024-11-27,2024-11-28,C0082,Customer 082,Male,43,Small Business,Bengaluru,Karnataka,South,P004,Office Chair,Furniture,Chairs,2,8518.59,5600,0.05,16185.32,11200,4985.32,Debit Card,Delivered,Online
+ORD00225,2024-08-11,2024-08-14,C0103,Customer 103,Male,36,Consumer,Jaipur,Rajasthan,North,P008,Coffee Maker,Home Appliances,Kitchen,2,3995.79,2800,0.0,7991.58,5600,2391.58,Net Banking,Delivered,Store
+ORD00226,2025-07-12,2025-07-18,C0049,Customer 049,Female,40,Consumer,Hyderabad,Telangana,South,P005,Desk,Furniture,Tables,1,12112.22,8200,0.1,10901.0,8200,2701.0,Credit Card,Delivered,Store
+ORD00227,2025-09-15,2025-09-18,C0114,Customer 114,Female,62,Small Business,Hyderabad,Telangana,South,P005,Desk,Furniture,Tables,4,12530.89,8200,0.15,42605.03,32800,9805.03,UPI,Delivered,Store
+ORD00228,2025-10-21,2025-10-23,C0038,Customer 038,Female,27,Consumer,Jaipur,Rajasthan,North,P010,Running Shoes,Fashion,Footwear,4,3337.33,1900,0.1,12014.39,7600,4414.39,Net Banking,Cancelled,Online
+ORD00229,2025-12-01,2025-12-05,C0055,Customer 055,Female,29,Consumer,Bhubaneswar,Odisha,East,P006,Notebook Pack,Stationery,Notebooks,3,471.94,220,0.05,1345.03,660,685.03,UPI,Delivered,Store
+ORD00230,2025-01-09,2025-01-12,C0016,Customer 016,Female,56,Consumer,Chennai,Tamil Nadu,South,P011,Backpack,Fashion,Bags,1,1795.48,950,0.2,1436.38,950,486.38,Debit Card,Delivered,Online
+ORD00231,2025-12-20,2025-12-22,C0109,Customer 109,Male,58,Corporate,Bhubaneswar,Odisha,East,P012,Monitor,Electronics,Computers,4,14389.3,10800,0.0,57557.2,43200,14357.2,Debit Card,Returned,Store
+ORD00232,2025-12-11,2025-12-13,C0149,Customer 149,Male,30,Small Business,Pune,Maharashtra,West,P012,Monitor,Electronics,Computers,5,14424.97,10800,0.15,61306.12,54000,7306.12,Debit Card,Delivered,Mobile App
+ORD00233,2024-08-28,2024-09-01,C0130,Customer 130,Female,63,Small Business,Kolkata,West Bengal,East,P005,Desk,Furniture,Tables,5,11761.68,8200,0.0,58808.4,41000,17808.4,Cash on Delivery,Delivered,Online
+ORD00234,2025-06-05,2025-06-10,C0085,Customer 085,Female,39,Consumer,Nagpur,Maharashtra,West,P003,Headphones,Electronics,Accessories,3,3417.22,2100,0.1,9226.49,6300,2926.49,UPI,Delivered,Online
+ORD00235,2024-12-01,2024-12-05,C0046,Customer 046,Male,19,Consumer,Nagpur,Maharashtra,West,P009,Mixer Grinder,Home Appliances,Kitchen,4,5640.29,3700,0.15,19176.99,14800,4376.99,Credit Card,Delivered,Mobile App
+ORD00236,2025-06-25,2025-06-26,C0065,Customer 065,Male,23,Consumer,Pune,Maharashtra,West,P005,Desk,Furniture,Tables,3,11686.16,8200,0.0,35058.48,24600,10458.48,Debit Card,Delivered,Online
+ORD00237,2025-10-23,2025-10-30,C0045,Customer 045,Female,45,Consumer,Bhubaneswar,Odisha,East,P010,Running Shoes,Fashion,Footwear,2,3268.35,1900,0.1,5883.03,3800,2083.03,Net Banking,Cancelled,Online
+ORD00238,2024-03-22,2024-03-26,C0080,Customer 080,Female,55,Consumer,Delhi,Delhi,North,P002,Smartphone,Electronics,Mobiles,5,28316.71,21000,0.0,141583.55,105000,36583.55,Debit Card,Delivered,Mobile App
+ORD00239,2024-07-07,2024-07-08,C0091,Customer 091,Female,20,Consumer,Jaipur,Rajasthan,North,P004,Office Chair,Furniture,Chairs,5,8307.82,5600,0.0,41539.1,28000,13539.1,UPI,Delivered,Online
+ORD00240,2025-10-28,2025-10-31,C0041,Customer 041,Male,46,Consumer,Mumbai,Maharashtra,West,P003,Headphones,Electronics,Accessories,3,3439.77,2100,0.05,9803.34,6300,3503.34,Credit Card,Delivered,Online
+ORD00241,2024-07-31,2024-08-06,C0034,Customer 034,Male,64,Corporate,Bengaluru,Karnataka,South,P003,Headphones,Electronics,Accessories,3,3501.48,2100,0.2,8403.55,6300,2103.55,Cash on Delivery,Delivered,Online
+ORD00242,2024-02-19,2024-02-25,C0005,Customer 005,Male,48,Consumer,Jaipur,Rajasthan,North,P010,Running Shoes,Fashion,Footwear,4,3178.99,1900,0.15,10808.57,7600,3208.57,Cash on Delivery,Delivered,Mobile App
+ORD00243,2024-02-19,2024-02-26,C0115,Customer 115,Male,56,Corporate,Mumbai,Maharashtra,West,P004,Office Chair,Furniture,Chairs,3,8729.58,5600,0.2,20950.99,16800,4150.99,UPI,Delivered,Store
+ORD00244,2025-05-03,2025-05-09,C0021,Customer 021,Male,50,Consumer,Chennai,Tamil Nadu,South,P001,Laptop,Electronics,Computers,4,67319.59,52000,0.1,242350.52,208000,34350.52,Net Banking,Delivered,Online
+ORD00245,2025-09-13,2025-09-14,C0147,Customer 147,Male,53,Small Business,Hyderabad,Telangana,South,P005,Desk,Furniture,Tables,4,11871.28,8200,0.05,45110.86,32800,12310.86,Debit Card,Delivered,Mobile App
+ORD00246,2025-09-20,2025-09-27,C0028,Customer 028,Male,37,Consumer,Chennai,Tamil Nadu,South,P004,Office Chair,Furniture,Chairs,5,8502.14,5600,0.05,40385.16,28000,12385.16,Debit Card,Delivered,Online
+ORD00247,2024-02-06,2024-02-08,C0057,Customer 057,Male,33,Consumer,Bhubaneswar,Odisha,East,P007,Pen Set,Stationery,Writing,4,247.84,90,0.1,892.22,360,532.22,Credit Card,Delivered,Online
+ORD00248,2024-01-06,2024-01-12,C0101,Customer 101,Female,55,Consumer,Delhi,Delhi,North,P012,Monitor,Electronics,Computers,3,13981.05,10800,0.15,35651.68,32400,3251.68,Cash on Delivery,Delivered,Online
+ORD00249,2024-08-09,2024-08-14,C0035,Customer 035,Male,30,Corporate,Chennai,Tamil Nadu,South,P010,Running Shoes,Fashion,Footwear,2,3076.86,1900,0.2,4922.98,3800,1122.98,Credit Card,Delivered,Store
+ORD00250,2024-09-02,2024-09-07,C0040,Customer 040,Female,52,Corporate,Chennai,Tamil Nadu,South,P001,Laptop,Electronics,Computers,1,65079.58,52000,0.0,65079.58,52000,13079.58,Cash on Delivery,Delivered,Store
+ORD00251,2024-10-18,2024-10-25,C0057,Customer 057,Male,33,Consumer,Bhubaneswar,Odisha,East,P002,Smartphone,Electronics,Mobiles,2,27505.14,21000,0.0,55010.28,42000,13010.28,Cash on Delivery,Delivered,Store
+ORD00252,2024-12-09,2024-12-11,C0074,Customer 074,Female,37,Consumer,Pune,Maharashtra,West,P006,Notebook Pack,Stationery,Notebooks,4,447.99,220,0.2,1433.57,880,553.57,UPI,Delivered,Store
+ORD00253,2025-11-03,2025-11-04,C0116,Customer 116,Male,56,Consumer,Bhubaneswar,Odisha,East,P012,Monitor,Electronics,Computers,5,15148.86,10800,0.2,60595.44,54000,6595.44,UPI,Delivered,Online
+ORD00254,2025-06-22,2025-06-25,C0103,Customer 103,Male,36,Consumer,Jaipur,Rajasthan,North,P006,Notebook Pack,Stationery,Notebooks,2,438.9,220,0.15,746.13,440,306.13,UPI,Delivered,Online
+ORD00255,2024-03-26,2024-03-31,C0089,Customer 089,Female,62,Consumer,Bhubaneswar,Odisha,East,P001,Laptop,Electronics,Computers,1,62361.14,52000,0.1,56125.03,52000,4125.03,Credit Card,Returned,Store
+ORD00256,2024-12-22,2024-12-23,C0061,Customer 061,Male,60,Consumer,Kolkata,West Bengal,East,P011,Backpack,Fashion,Bags,5,1806.69,950,0.05,8581.78,4750,3831.78,Credit Card,Delivered,Online
+ORD00257,2025-01-31,2025-02-02,C0071,Customer 071,Male,51,Consumer,Bhubaneswar,Odisha,East,P005,Desk,Furniture,Tables,4,11714.28,8200,0.0,46857.12,32800,14057.12,Credit Card,Delivered,Online
+ORD00258,2025-05-20,2025-05-24,C0037,Customer 037,Male,22,Consumer,Pune,Maharashtra,West,P005,Desk,Furniture,Tables,5,12105.02,8200,0.05,57498.85,41000,16498.85,Net Banking,Returned,Store
+ORD00259,2025-10-27,2025-11-02,C0019,Customer 019,Male,51,Consumer,Chennai,Tamil Nadu,South,P011,Backpack,Fashion,Bags,2,1835.7,950,0.05,3487.83,1900,1587.83,UPI,Cancelled,Store
+ORD00260,2024-11-19,2024-11-23,C0003,Customer 003,Male,54,Consumer,Jaipur,Rajasthan,North,P002,Smartphone,Electronics,Mobiles,1,28021.5,21000,0.15,23818.27,21000,2818.27,UPI,Delivered,Mobile App
+ORD00261,2025-11-07,2025-11-12,C0090,Customer 090,Female,25,Consumer,Hyderabad,Telangana,South,P008,Coffee Maker,Home Appliances,Kitchen,3,4355.0,2800,0.15,11105.25,8400,2705.25,Net Banking,Delivered,Store
+ORD00262,2024-04-23,2024-04-30,C0107,Customer 107,Male,32,Small Business,Nagpur,Maharashtra,West,P003,Headphones,Electronics,Accessories,4,3390.84,2100,0.05,12885.19,8400,4485.19,Net Banking,Delivered,Store
+ORD00263,2025-05-19,2025-05-20,C0047,Customer 047,Female,55,Consumer,Chennai,Tamil Nadu,South,P003,Headphones,Electronics,Accessories,3,3394.93,2100,0.15,8657.07,6300,2357.07,Cash on Delivery,Delivered,Mobile App
+ORD00264,2025-03-04,2025-03-09,C0025,Customer 025,Female,58,Consumer,Bhubaneswar,Odisha,East,P009,Mixer Grinder,Home Appliances,Kitchen,2,5342.13,3700,0.05,10150.05,7400,2750.05,Credit Card,Delivered,Online
+ORD00265,2025-11-28,2025-12-04,C0135,Customer 135,Female,55,Small Business,Jaipur,Rajasthan,North,P001,Laptop,Electronics,Computers,5,64815.66,52000,0.15,275466.56,260000,15466.56,Cash on Delivery,Delivered,Online
+ORD00266,2025-07-28,2025-08-01,C0014,Customer 014,Female,50,Corporate,Hyderabad,Telangana,South,P004,Office Chair,Furniture,Chairs,3,8838.4,5600,0.1,23863.68,16800,7063.68,Debit Card,Cancelled,Online
+ORD00267,2024-01-03,2024-01-05,C0059,Customer 059,Female,25,Consumer,Mumbai,Maharashtra,West,P005,Desk,Furniture,Tables,4,11609.44,8200,0.05,44115.87,32800,11315.87,Credit Card,Delivered,Store
+ORD00268,2025-09-07,2025-09-08,C0093,Customer 093,Male,33,Small Business,Kolkata,West Bengal,East,P012,Monitor,Electronics,Computers,5,13891.4,10800,0.05,65984.15,54000,11984.15,UPI,Delivered,Mobile App
+ORD00269,2024-03-30,2024-04-01,C0050,Customer 050,Female,42,Consumer,Hyderabad,Telangana,South,P003,Headphones,Electronics,Accessories,1,3528.15,2100,0.05,3351.74,2100,1251.74,Debit Card,Delivered,Mobile App
+ORD00270,2025-06-21,2025-06-24,C0047,Customer 047,Female,55,Consumer,Chennai,Tamil Nadu,South,P002,Smartphone,Electronics,Mobiles,1,27634.8,21000,0.15,23489.58,21000,2489.58,Net Banking,Delivered,Online
+ORD00271,2025-05-24,2025-05-25,C0049,Customer 049,Female,40,Consumer,Hyderabad,Telangana,South,P003,Headphones,Electronics,Accessories,3,3578.31,2100,0.05,10198.18,6300,3898.18,Net Banking,Delivered,Mobile App
+ORD00272,2024-02-25,2024-02-26,C0107,Customer 107,Male,32,Small Business,Nagpur,Maharashtra,West,P011,Backpack,Fashion,Bags,2,1863.65,950,0.0,3727.3,1900,1827.3,UPI,Delivered,Store
+ORD00273,2024-07-27,2024-08-02,C0116,Customer 116,Male,56,Consumer,Bhubaneswar,Odisha,East,P006,Notebook Pack,Stationery,Notebooks,5,472.01,220,0.1,2124.05,1100,1024.05,Debit Card,Delivered,Mobile App
+ORD00274,2024-07-31,2024-08-04,C0142,Customer 142,Male,20,Corporate,Mumbai,Maharashtra,West,P001,Laptop,Electronics,Computers,1,66203.9,52000,0.1,59583.51,52000,7583.51,Cash on Delivery,Delivered,Online
+ORD00275,2024-09-12,2024-09-16,C0010,Customer 010,Female,20,Corporate,Chennai,Tamil Nadu,South,P005,Desk,Furniture,Tables,2,11766.58,8200,0.05,22356.5,16400,5956.5,Debit Card,Delivered,Online
+ORD00276,2025-08-11,2025-08-18,C0007,Customer 007,Male,57,Corporate,Kolkata,West Bengal,East,P002,Smartphone,Electronics,Mobiles,2,28542.81,21000,0.0,57085.62,42000,15085.62,Net Banking,Delivered,Online
+ORD00277,2025-02-20,2025-02-21,C0066,Customer 066,Male,26,Small Business,Jaipur,Rajasthan,North,P002,Smartphone,Electronics,Mobiles,1,29364.12,21000,0.15,24959.5,21000,3959.5,UPI,Delivered,Store
+ORD00278,2025-09-12,2025-09-17,C0016,Customer 016,Female,56,Consumer,Chennai,Tamil Nadu,South,P001,Laptop,Electronics,Computers,2,61821.08,52000,0.05,117460.05,104000,13460.05,Net Banking,Delivered,Mobile App
+ORD00279,2024-10-16,2024-10-18,C0146,Customer 146,Female,27,Consumer,Chennai,Tamil Nadu,South,P004,Office Chair,Furniture,Chairs,3,8581.98,5600,0.1,23171.35,16800,6371.35,UPI,Delivered,Mobile App
+ORD00280,2024-10-11,2024-10-17,C0071,Customer 071,Male,51,Consumer,Bhubaneswar,Odisha,East,P011,Backpack,Fashion,Bags,2,1763.53,950,0.1,3174.35,1900,1274.35,Credit Card,Delivered,Mobile App
+ORD00281,2025-10-25,2025-11-01,C0081,Customer 081,Male,57,Consumer,Nagpur,Maharashtra,West,P009,Mixer Grinder,Home Appliances,Kitchen,3,5592.78,3700,0.1,15100.51,11100,4000.51,Debit Card,Delivered,Online
+ORD00282,2024-04-10,2024-04-11,C0147,Customer 147,Male,53,Small Business,Hyderabad,Telangana,South,P007,Pen Set,Stationery,Writing,5,242.45,90,0.0,1212.25,450,762.25,Cash on Delivery,Delivered,Online
+ORD00283,2025-11-08,2025-11-14,C0023,Customer 023,Female,44,Consumer,Pune,Maharashtra,West,P011,Backpack,Fashion,Bags,1,1823.69,950,0.1,1641.32,950,691.32,UPI,Delivered,Mobile App
+ORD00284,2025-10-03,2025-10-08,C0134,Customer 134,Female,39,Small Business,Bengaluru,Karnataka,South,P009,Mixer Grinder,Home Appliances,Kitchen,3,5855.9,3700,0.1,15810.93,11100,4710.93,Credit Card,Delivered,Store
+ORD00285,2025-05-05,2025-05-11,C0062,Customer 062,Male,33,Corporate,Chennai,Tamil Nadu,South,P006,Notebook Pack,Stationery,Notebooks,2,436.61,220,0.0,873.22,440,433.22,Cash on Delivery,Delivered,Store
+ORD00286,2024-02-12,2024-02-13,C0126,Customer 126,Male,25,Consumer,Bhubaneswar,Odisha,East,P007,Pen Set,Stationery,Writing,3,252.13,90,0.1,680.75,270,410.75,Debit Card,Delivered,Store
+ORD00287,2024-07-27,2024-08-02,C0029,Customer 029,Female,19,Corporate,Bengaluru,Karnataka,South,P008,Coffee Maker,Home Appliances,Kitchen,4,4244.6,2800,0.1,15280.56,11200,4080.56,Net Banking,Delivered,Online
+ORD00288,2025-12-13,2025-12-20,C0127,Customer 127,Male,36,Consumer,Jaipur,Rajasthan,North,P007,Pen Set,Stationery,Writing,3,252.31,90,0.0,756.93,270,486.93,Net Banking,Delivered,Store
+ORD00289,2024-10-04,2024-10-09,C0135,Customer 135,Female,55,Small Business,Jaipur,Rajasthan,North,P010,Running Shoes,Fashion,Footwear,5,3182.8,1900,0.05,15118.3,9500,5618.3,Debit Card,Delivered,Store
+ORD00290,2024-07-12,2024-07-15,C0056,Customer 056,Male,35,Corporate,Hyderabad,Telangana,South,P007,Pen Set,Stationery,Writing,2,242.33,90,0.0,484.66,180,304.66,UPI,Delivered,Mobile App
+ORD00291,2025-12-20,2025-12-22,C0058,Customer 058,Female,42,Small Business,Delhi,Delhi,North,P007,Pen Set,Stationery,Writing,5,257.89,90,0.05,1224.98,450,774.98,UPI,Delivered,Mobile App
+ORD00292,2025-02-22,2025-02-23,C0121,Customer 121,Female,62,Consumer,Mumbai,Maharashtra,West,P010,Running Shoes,Fashion,Footwear,5,3168.68,1900,0.2,12674.72,9500,3174.72,Net Banking,Delivered,Mobile App
+ORD00293,2025-04-18,2025-04-22,C0140,Customer 140,Female,55,Small Business,Kolkata,West Bengal,East,P011,Backpack,Fashion,Bags,5,1857.5,950,0.0,9287.5,4750,4537.5,Debit Card,Delivered,Online
+ORD00294,2025-07-18,2025-07-25,C0095,Customer 095,Female,29,Consumer,Kolkata,West Bengal,East,P009,Mixer Grinder,Home Appliances,Kitchen,3,5349.86,3700,0.05,15247.1,11100,4147.1,Cash on Delivery,Returned,Mobile App
+ORD00295,2025-07-23,2025-07-28,C0009,Customer 009,Female,55,Consumer,Delhi,Delhi,North,P007,Pen Set,Stationery,Writing,5,240.49,90,0.05,1142.33,450,692.33,Debit Card,Delivered,Online
+ORD00296,2024-09-19,2024-09-21,C0048,Customer 048,Male,41,Consumer,Delhi,Delhi,North,P011,Backpack,Fashion,Bags,1,1748.72,950,0.1,1573.85,950,623.85,Credit Card,Delivered,Store
+ORD00297,2025-07-17,2025-07-22,C0122,Customer 122,Male,22,Consumer,Jaipur,Rajasthan,North,P005,Desk,Furniture,Tables,2,12496.12,8200,0.0,24992.24,16400,8592.24,Cash on Delivery,Delivered,Mobile App
+ORD00298,2025-01-27,2025-02-01,C0039,Customer 039,Male,26,Corporate,Hyderabad,Telangana,South,P008,Coffee Maker,Home Appliances,Kitchen,4,3996.92,2800,0.1,14388.91,11200,3188.91,Net Banking,Returned,Store
+ORD00299,2024-04-14,2024-04-17,C0027,Customer 027,Male,44,Corporate,Mumbai,Maharashtra,West,P010,Running Shoes,Fashion,Footwear,2,3202.3,1900,0.1,5764.14,3800,1964.14,UPI,Delivered,Online
+ORD00300,2024-04-10,2024-04-14,C0125,Customer 125,Female,35,Consumer,Jaipur,Rajasthan,North,P003,Headphones,Electronics,Accessories,5,3385.52,2100,0.2,13542.08,10500,3042.08,Credit Card,Delivered,Online
+ORD00301,2024-06-25,2024-06-29,C0083,Customer 083,Female,46,Consumer,Jaipur,Rajasthan,North,P007,Pen Set,Stationery,Writing,1,244.63,90,0.2,195.7,90,105.7,Net Banking,Delivered,Online
+ORD00302,2024-07-05,2024-07-09,C0036,Customer 036,Female,52,Consumer,Nagpur,Maharashtra,West,P004,Office Chair,Furniture,Chairs,5,8651.56,5600,0.1,38932.02,28000,10932.02,UPI,Delivered,Store
+ORD00303,2024-08-23,2024-08-26,C0102,Customer 102,Male,42,Consumer,Bengaluru,Karnataka,South,P008,Coffee Maker,Home Appliances,Kitchen,3,4265.1,2800,0.0,12795.3,8400,4395.3,UPI,Cancelled,Online
+ORD00304,2025-04-12,2025-04-18,C0099,Customer 099,Male,58,Small Business,Kolkata,West Bengal,East,P007,Pen Set,Stationery,Writing,3,253.0,90,0.1,683.1,270,413.1,Cash on Delivery,Delivered,Mobile App
+ORD00305,2024-04-10,2024-04-17,C0140,Customer 140,Female,55,Small Business,Kolkata,West Bengal,East,P002,Smartphone,Electronics,Mobiles,2,26814.87,21000,0.15,45585.28,42000,3585.28,UPI,Delivered,Online
+ORD00306,2025-09-24,2025-09-27,C0091,Customer 091,Female,20,Consumer,Jaipur,Rajasthan,North,P006,Notebook Pack,Stationery,Notebooks,2,445.61,220,0.05,846.66,440,406.66,UPI,Delivered,Mobile App
+ORD00307,2025-09-22,2025-09-23,C0118,Customer 118,Male,26,Consumer,Mumbai,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,5,4027.27,2800,0.2,16109.08,14000,2109.08,Credit Card,Delivered,Mobile App
+ORD00308,2024-11-14,2024-11-17,C0086,Customer 086,Male,53,Consumer,Bhubaneswar,Odisha,East,P012,Monitor,Electronics,Computers,5,14867.52,10800,0.05,70620.72,54000,16620.72,Net Banking,Delivered,Online
+ORD00309,2025-08-09,2025-08-11,C0070,Customer 070,Female,50,Consumer,Pune,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,4,4362.39,2800,0.05,16577.08,11200,5377.08,Net Banking,Delivered,Store
+ORD00310,2024-03-03,2024-03-05,C0047,Customer 047,Female,55,Consumer,Chennai,Tamil Nadu,South,P010,Running Shoes,Fashion,Footwear,1,3315.48,1900,0.0,3315.48,1900,1415.48,Debit Card,Delivered,Mobile App
+ORD00311,2025-10-25,2025-11-01,C0053,Customer 053,Male,31,Corporate,Mumbai,Maharashtra,West,P011,Backpack,Fashion,Bags,2,1812.82,950,0.2,2900.51,1900,1000.51,Credit Card,Delivered,Store
+ORD00312,2024-02-13,2024-02-16,C0052,Customer 052,Female,44,Corporate,Bengaluru,Karnataka,South,P005,Desk,Furniture,Tables,4,11995.88,8200,0.0,47983.52,32800,15183.52,Credit Card,Delivered,Store
+ORD00313,2024-05-14,2024-05-18,C0105,Customer 105,Female,29,Consumer,Delhi,Delhi,North,P007,Pen Set,Stationery,Writing,2,258.07,90,0.0,516.14,180,336.14,Debit Card,Delivered,Store
+ORD00314,2025-12-25,2025-12-30,C0124,Customer 124,Male,61,Consumer,Jaipur,Rajasthan,North,P010,Running Shoes,Fashion,Footwear,2,3322.12,1900,0.05,6312.03,3800,2512.03,Cash on Delivery,Delivered,Mobile App
+ORD00315,2024-05-04,2024-05-10,C0001,Customer 001,Female,55,Small Business,Pune,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,1,4331.84,2800,0.05,4115.25,2800,1315.25,Cash on Delivery,Delivered,Store
+ORD00316,2024-06-01,2024-06-04,C0137,Customer 137,Other,23,Corporate,Pune,Maharashtra,West,P012,Monitor,Electronics,Computers,3,14102.37,10800,0.0,42307.11,32400,9907.11,Debit Card,Delivered,Online
+ORD00317,2025-02-16,2025-02-18,C0137,Customer 137,Other,23,Corporate,Pune,Maharashtra,West,P005,Desk,Furniture,Tables,1,12474.2,8200,0.15,10603.07,8200,2403.07,Debit Card,Delivered,Store
+ORD00318,2024-08-08,2024-08-13,C0059,Customer 059,Female,25,Consumer,Mumbai,Maharashtra,West,P006,Notebook Pack,Stationery,Notebooks,3,448.73,220,0.05,1278.88,660,618.88,Debit Card,Delivered,Store
+ORD00319,2025-07-26,2025-08-01,C0019,Customer 019,Male,51,Consumer,Chennai,Tamil Nadu,South,P006,Notebook Pack,Stationery,Notebooks,4,463.53,220,0.05,1761.41,880,881.41,Net Banking,Delivered,Online
+ORD00320,2025-04-30,2025-05-02,C0013,Customer 013,Male,24,Consumer,Chennai,Tamil Nadu,South,P007,Pen Set,Stationery,Writing,4,254.29,90,0.0,1017.16,360,657.16,Net Banking,Delivered,Store
+ORD00321,2024-10-10,2024-10-13,C0025,Customer 025,Female,58,Consumer,Bhubaneswar,Odisha,East,P012,Monitor,Electronics,Computers,1,15043.53,10800,0.2,12034.82,10800,1234.82,Cash on Delivery,Delivered,Mobile App
+ORD00322,2025-11-19,2025-11-22,C0082,Customer 082,Male,43,Small Business,Bengaluru,Karnataka,South,P001,Laptop,Electronics,Computers,5,65212.81,52000,0.1,293457.65,260000,33457.65,Cash on Delivery,Delivered,Mobile App
+ORD00323,2024-01-16,2024-01-20,C0084,Customer 084,Male,38,Small Business,Bhubaneswar,Odisha,East,P009,Mixer Grinder,Home Appliances,Kitchen,3,5415.42,3700,0.0,16246.26,11100,5146.26,Cash on Delivery,Delivered,Mobile App
+ORD00324,2024-08-07,2024-08-09,C0012,Customer 012,Male,35,Consumer,Bhubaneswar,Odisha,East,P003,Headphones,Electronics,Accessories,5,3404.24,2100,0.15,14468.02,10500,3968.02,UPI,Delivered,Mobile App
+ORD00325,2024-11-04,2024-11-08,C0061,Customer 061,Male,60,Consumer,Kolkata,West Bengal,East,P001,Laptop,Electronics,Computers,3,64059.33,52000,0.15,163351.29,156000,7351.29,Debit Card,Delivered,Online
+ORD00326,2025-09-07,2025-09-13,C0039,Customer 039,Male,26,Corporate,Hyderabad,Telangana,South,P009,Mixer Grinder,Home Appliances,Kitchen,2,5820.03,3700,0.05,11058.06,7400,3658.06,UPI,Delivered,Online
+ORD00327,2024-01-25,2024-01-28,C0030,Customer 030,Female,40,Consumer,Delhi,Delhi,North,P007,Pen Set,Stationery,Writing,3,242.04,90,0.05,689.81,270,419.81,Credit Card,Delivered,Store
+ORD00328,2025-12-23,2025-12-24,C0014,Customer 014,Female,50,Corporate,Hyderabad,Telangana,South,P007,Pen Set,Stationery,Writing,2,256.62,90,0.0,513.24,180,333.24,Cash on Delivery,Delivered,Mobile App
+ORD00329,2025-07-19,2025-07-21,C0027,Customer 027,Male,44,Corporate,Mumbai,Maharashtra,West,P003,Headphones,Electronics,Accessories,4,3403.85,2100,0.0,13615.4,8400,5215.4,Debit Card,Delivered,Mobile App
+ORD00330,2025-02-18,2025-02-25,C0017,Customer 017,Female,50,Consumer,Nagpur,Maharashtra,West,P001,Laptop,Electronics,Computers,3,66289.79,52000,0.15,169038.96,156000,13038.96,Net Banking,Delivered,Store
+ORD00331,2025-07-02,2025-07-09,C0066,Customer 066,Male,26,Small Business,Jaipur,Rajasthan,North,P008,Coffee Maker,Home Appliances,Kitchen,4,4020.43,2800,0.05,15277.63,11200,4077.63,UPI,Returned,Online
+ORD00332,2024-02-10,2024-02-16,C0014,Customer 014,Female,50,Corporate,Hyderabad,Telangana,South,P009,Mixer Grinder,Home Appliances,Kitchen,5,5767.73,3700,0.0,28838.65,18500,10338.65,Cash on Delivery,Delivered,Online
+ORD00333,2025-03-15,2025-03-18,C0033,Customer 033,Female,35,Consumer,Delhi,Delhi,North,P010,Running Shoes,Fashion,Footwear,4,3123.12,1900,0.1,11243.23,7600,3643.23,Net Banking,Delivered,Online
+ORD00334,2024-03-08,2024-03-13,C0119,Customer 119,Male,40,Corporate,Chennai,Tamil Nadu,South,P002,Smartphone,Electronics,Mobiles,2,28537.28,21000,0.0,57074.56,42000,15074.56,Credit Card,Delivered,Store
+ORD00335,2024-11-27,2024-11-30,C0087,Customer 087,Male,21,Consumer,Kolkata,West Bengal,East,P012,Monitor,Electronics,Computers,3,14847.76,10800,0.0,44543.28,32400,12143.28,Cash on Delivery,Cancelled,Mobile App
+ORD00336,2025-01-20,2025-01-25,C0013,Customer 013,Male,24,Consumer,Chennai,Tamil Nadu,South,P007,Pen Set,Stationery,Writing,5,256.76,90,0.1,1155.42,450,705.42,Credit Card,Cancelled,Store
+ORD00337,2024-11-25,2024-11-30,C0092,Customer 092,Male,46,Consumer,Chennai,Tamil Nadu,South,P001,Laptop,Electronics,Computers,4,63887.07,52000,0.0,255548.28,208000,47548.28,UPI,Delivered,Online
+ORD00338,2024-01-16,2024-01-17,C0136,Customer 136,Female,60,Corporate,Pune,Maharashtra,West,P002,Smartphone,Electronics,Mobiles,2,26711.85,21000,0.1,48081.33,42000,6081.33,Cash on Delivery,Delivered,Store
+ORD00339,2025-07-13,2025-07-18,C0079,Customer 079,Male,62,Consumer,Mumbai,Maharashtra,West,P004,Office Chair,Furniture,Chairs,2,8319.64,5600,0.2,13311.42,11200,2111.42,Debit Card,Delivered,Online
+ORD00340,2025-12-12,2025-12-19,C0132,Customer 132,Female,50,Consumer,Pune,Maharashtra,West,P012,Monitor,Electronics,Computers,5,14093.99,10800,0.05,66946.45,54000,12946.45,Net Banking,Delivered,Store
+ORD00341,2025-09-20,2025-09-24,C0020,Customer 020,Female,45,Consumer,Hyderabad,Telangana,South,P003,Headphones,Electronics,Accessories,3,3564.35,2100,0.15,9089.09,6300,2789.09,Debit Card,Delivered,Store
+ORD00342,2025-01-16,2025-01-19,C0075,Customer 075,Male,49,Consumer,Hyderabad,Telangana,South,P004,Office Chair,Furniture,Chairs,4,8443.05,5600,0.15,28706.37,22400,6306.37,UPI,Delivered,Online
+ORD00343,2024-09-27,2024-10-02,C0114,Customer 114,Female,62,Small Business,Hyderabad,Telangana,South,P003,Headphones,Electronics,Accessories,5,3593.63,2100,0.0,17968.15,10500,7468.15,Credit Card,Delivered,Online
+ORD00344,2024-08-15,2024-08-21,C0042,Customer 042,Female,37,Consumer,Jaipur,Rajasthan,North,P006,Notebook Pack,Stationery,Notebooks,3,469.78,220,0.15,1197.94,660,537.94,Credit Card,Delivered,Online
+ORD00345,2024-01-05,2024-01-09,C0030,Customer 030,Female,40,Consumer,Delhi,Delhi,North,P009,Mixer Grinder,Home Appliances,Kitchen,5,5497.92,3700,0.1,24740.64,18500,6240.64,Debit Card,Delivered,Online
+ORD00346,2025-09-07,2025-09-10,C0126,Customer 126,Male,25,Consumer,Bhubaneswar,Odisha,East,P002,Smartphone,Electronics,Mobiles,4,26701.42,21000,0.2,85444.54,84000,1444.54,Debit Card,Delivered,Store
+ORD00347,2024-11-12,2024-11-14,C0003,Customer 003,Male,54,Consumer,Jaipur,Rajasthan,North,P001,Laptop,Electronics,Computers,5,63534.71,52000,0.0,317673.55,260000,57673.55,UPI,Delivered,Store
+ORD00348,2024-04-01,2024-04-03,C0081,Customer 081,Male,57,Consumer,Nagpur,Maharashtra,West,P001,Laptop,Electronics,Computers,1,63888.99,52000,0.1,57500.09,52000,5500.09,UPI,Delivered,Online
+ORD00349,2024-12-25,2025-01-01,C0062,Customer 062,Male,33,Corporate,Chennai,Tamil Nadu,South,P001,Laptop,Electronics,Computers,2,62702.55,52000,0.0,125405.1,104000,21405.1,UPI,Cancelled,Store
+ORD00350,2025-02-01,2025-02-08,C0097,Customer 097,Female,43,Corporate,Bhubaneswar,Odisha,East,P008,Coffee Maker,Home Appliances,Kitchen,4,4075.69,2800,0.2,13042.21,11200,1842.21,UPI,Delivered,Online
+ORD00351,2024-11-15,2024-11-22,C0019,Customer 019,Male,51,Consumer,Chennai,Tamil Nadu,South,P005,Desk,Furniture,Tables,2,11854.95,8200,0.2,18967.92,16400,2567.92,UPI,Delivered,Mobile App
+ORD00352,2024-10-24,2024-10-31,C0089,Customer 089,Female,62,Consumer,Bhubaneswar,Odisha,East,P001,Laptop,Electronics,Computers,2,62719.7,52000,0.1,112895.46,104000,8895.46,Debit Card,Delivered,Store
+ORD00353,2024-08-29,2024-08-31,C0018,Customer 018,Male,18,Corporate,Kolkata,West Bengal,East,P006,Notebook Pack,Stationery,Notebooks,5,429.05,220,0.15,1823.46,1100,723.46,Credit Card,Delivered,Mobile App
+ORD00354,2025-09-29,2025-10-01,C0084,Customer 084,Male,38,Small Business,Bhubaneswar,Odisha,East,P001,Laptop,Electronics,Computers,1,65583.63,52000,0.0,65583.63,52000,13583.63,Net Banking,Delivered,Store
+ORD00355,2024-09-06,2024-09-11,C0072,Customer 072,Male,56,Corporate,Kolkata,West Bengal,East,P005,Desk,Furniture,Tables,3,12075.76,8200,0.0,36227.28,24600,11627.28,Debit Card,Delivered,Store
+ORD00356,2025-06-22,2025-06-25,C0119,Customer 119,Male,40,Corporate,Chennai,Tamil Nadu,South,P006,Notebook Pack,Stationery,Notebooks,4,428.0,220,0.0,1712.0,880,832.0,UPI,Cancelled,Online
+ORD00357,2025-12-23,2025-12-25,C0020,Customer 020,Female,45,Consumer,Hyderabad,Telangana,South,P010,Running Shoes,Fashion,Footwear,4,3143.81,1900,0.05,11946.48,7600,4346.48,Credit Card,Delivered,Mobile App
+ORD00358,2025-11-09,2025-11-11,C0098,Customer 098,Male,20,Consumer,Mumbai,Maharashtra,West,P011,Backpack,Fashion,Bags,1,1874.41,950,0.0,1874.41,950,924.41,Net Banking,Delivered,Online
+ORD00359,2025-01-17,2025-01-18,C0104,Customer 104,Male,24,Consumer,Pune,Maharashtra,West,P002,Smartphone,Electronics,Mobiles,2,28832.33,21000,0.2,46131.73,42000,4131.73,Credit Card,Returned,Online
+ORD00360,2024-03-23,2024-03-25,C0112,Customer 112,Female,59,Consumer,Hyderabad,Telangana,South,P008,Coffee Maker,Home Appliances,Kitchen,5,4109.06,2800,0.05,19518.04,14000,5518.04,Debit Card,Delivered,Online
+ORD00361,2024-05-25,2024-05-30,C0039,Customer 039,Male,26,Corporate,Hyderabad,Telangana,South,P006,Notebook Pack,Stationery,Notebooks,2,450.26,220,0.2,720.42,440,280.42,UPI,Delivered,Store
+ORD00362,2024-06-08,2024-06-14,C0103,Customer 103,Male,36,Consumer,Jaipur,Rajasthan,North,P009,Mixer Grinder,Home Appliances,Kitchen,4,5475.8,3700,0.1,19712.88,14800,4912.88,Cash on Delivery,Delivered,Store
+ORD00363,2025-06-28,2025-06-30,C0029,Customer 029,Female,19,Corporate,Bengaluru,Karnataka,South,P001,Laptop,Electronics,Computers,3,62792.2,52000,0.1,169538.94,156000,13538.94,UPI,Delivered,Mobile App
+ORD00364,2024-04-12,2024-04-15,C0140,Customer 140,Female,55,Small Business,Kolkata,West Bengal,East,P010,Running Shoes,Fashion,Footwear,5,3191.32,1900,0.1,14360.94,9500,4860.94,Debit Card,Delivered,Online
+ORD00365,2025-07-03,2025-07-04,C0129,Customer 129,Other,36,Corporate,Mumbai,Maharashtra,West,P012,Monitor,Electronics,Computers,4,14130.04,10800,0.1,50868.14,43200,7668.14,Cash on Delivery,Delivered,Online
+ORD00366,2025-04-24,2025-04-29,C0060,Customer 060,Male,65,Corporate,Bhubaneswar,Odisha,East,P010,Running Shoes,Fashion,Footwear,3,3280.27,1900,0.0,9840.81,5700,4140.81,UPI,Delivered,Mobile App
+ORD00367,2024-11-23,2024-11-28,C0074,Customer 074,Female,37,Consumer,Pune,Maharashtra,West,P010,Running Shoes,Fashion,Footwear,3,3343.41,1900,0.1,9027.21,5700,3327.21,Credit Card,Delivered,Online
+ORD00368,2024-10-17,2024-10-20,C0066,Customer 066,Male,26,Small Business,Jaipur,Rajasthan,North,P003,Headphones,Electronics,Accessories,2,3524.76,2100,0.05,6697.04,4200,2497.04,Net Banking,Delivered,Online
+ORD00369,2025-09-12,2025-09-19,C0059,Customer 059,Female,25,Consumer,Mumbai,Maharashtra,West,P004,Office Chair,Furniture,Chairs,1,8746.42,5600,0.05,8309.1,5600,2709.1,Net Banking,Delivered,Online
+ORD00370,2024-04-19,2024-04-26,C0058,Customer 058,Female,42,Small Business,Delhi,Delhi,North,P003,Headphones,Electronics,Accessories,1,3326.74,2100,0.1,2994.07,2100,894.07,Net Banking,Delivered,Store
+ORD00371,2024-06-21,2024-06-28,C0135,Customer 135,Female,55,Small Business,Jaipur,Rajasthan,North,P005,Desk,Furniture,Tables,4,12299.42,8200,0.05,46737.8,32800,13937.8,Net Banking,Cancelled,Store
+ORD00372,2025-05-11,2025-05-18,C0048,Customer 048,Male,41,Consumer,Delhi,Delhi,North,P008,Coffee Maker,Home Appliances,Kitchen,4,4030.97,2800,0.15,13705.3,11200,2505.3,Credit Card,Delivered,Mobile App
+ORD00373,2025-09-23,2025-09-27,C0092,Customer 092,Male,46,Consumer,Chennai,Tamil Nadu,South,P008,Coffee Maker,Home Appliances,Kitchen,3,4080.54,2800,0.0,12241.62,8400,3841.62,Net Banking,Delivered,Store
+ORD00374,2024-04-11,2024-04-13,C0121,Customer 121,Female,62,Consumer,Mumbai,Maharashtra,West,P006,Notebook Pack,Stationery,Notebooks,1,447.57,220,0.05,425.19,220,205.19,Cash on Delivery,Delivered,Online
+ORD00375,2024-02-17,2024-02-21,C0022,Customer 022,Male,54,Consumer,Pune,Maharashtra,West,P009,Mixer Grinder,Home Appliances,Kitchen,2,5776.83,3700,0.2,9242.93,7400,1842.93,UPI,Delivered,Mobile App
+ORD00376,2025-04-25,2025-04-28,C0002,Customer 002,Female,51,Small Business,Pune,Maharashtra,West,P011,Backpack,Fashion,Bags,1,1758.11,950,0.1,1582.3,950,632.3,Net Banking,Delivered,Online
+ORD00377,2024-08-08,2024-08-14,C0038,Customer 038,Female,27,Consumer,Jaipur,Rajasthan,North,P008,Coffee Maker,Home Appliances,Kitchen,5,4076.21,2800,0.05,19362.0,14000,5362.0,Net Banking,Delivered,Store
+ORD00378,2024-10-12,2024-10-19,C0120,Customer 120,Male,56,Consumer,Bhubaneswar,Odisha,East,P012,Monitor,Electronics,Computers,1,15173.64,10800,0.15,12897.59,10800,2097.59,Cash on Delivery,Delivered,Online
+ORD00379,2024-08-22,2024-08-25,C0040,Customer 040,Female,52,Corporate,Chennai,Tamil Nadu,South,P002,Smartphone,Electronics,Mobiles,4,29268.97,21000,0.0,117075.88,84000,33075.88,Credit Card,Delivered,Mobile App
+ORD00380,2024-07-31,2024-08-05,C0106,Customer 106,Female,33,Corporate,Jaipur,Rajasthan,North,P010,Running Shoes,Fashion,Footwear,1,3246.86,1900,0.05,3084.52,1900,1184.52,Net Banking,Delivered,Mobile App
+ORD00381,2025-05-12,2025-05-14,C0043,Customer 043,Female,33,Consumer,Mumbai,Maharashtra,West,P004,Office Chair,Furniture,Chairs,2,8458.6,5600,0.1,15225.48,11200,4025.48,Net Banking,Delivered,Online
+ORD00382,2025-08-15,2025-08-17,C0115,Customer 115,Male,56,Corporate,Mumbai,Maharashtra,West,P009,Mixer Grinder,Home Appliances,Kitchen,5,5506.13,3700,0.0,27530.65,18500,9030.65,Credit Card,Delivered,Store
+ORD00383,2025-05-13,2025-05-15,C0010,Customer 010,Female,20,Corporate,Chennai,Tamil Nadu,South,P003,Headphones,Electronics,Accessories,2,3566.11,2100,0.0,7132.22,4200,2932.22,Debit Card,Returned,Online
+ORD00384,2025-01-29,2025-01-30,C0036,Customer 036,Female,52,Consumer,Nagpur,Maharashtra,West,P011,Backpack,Fashion,Bags,4,1846.98,950,0.1,6649.13,3800,2849.13,UPI,Delivered,Online
+ORD00385,2024-01-29,2024-02-01,C0011,Customer 011,Male,53,Consumer,Bhubaneswar,Odisha,East,P010,Running Shoes,Fashion,Footwear,1,3358.73,1900,0.0,3358.73,1900,1458.73,Credit Card,Delivered,Mobile App
+ORD00386,2024-01-25,2024-01-31,C0061,Customer 061,Male,60,Consumer,Kolkata,West Bengal,East,P008,Coffee Maker,Home Appliances,Kitchen,1,4067.19,2800,0.15,3457.11,2800,657.11,Net Banking,Delivered,Store
+ORD00387,2025-08-12,2025-08-13,C0046,Customer 046,Male,19,Consumer,Nagpur,Maharashtra,West,P005,Desk,Furniture,Tables,2,11484.28,8200,0.05,21820.13,16400,5420.13,UPI,Delivered,Mobile App
+ORD00388,2025-07-20,2025-07-27,C0070,Customer 070,Female,50,Consumer,Pune,Maharashtra,West,P004,Office Chair,Furniture,Chairs,1,8682.69,5600,0.0,8682.69,5600,3082.69,Cash on Delivery,Delivered,Store
+ORD00389,2024-02-18,2024-02-20,C0035,Customer 035,Male,30,Corporate,Chennai,Tamil Nadu,South,P002,Smartphone,Electronics,Mobiles,3,29362.46,21000,0.1,79278.64,63000,16278.64,UPI,Delivered,Store
+ORD00390,2024-12-14,2024-12-19,C0084,Customer 084,Male,38,Small Business,Bhubaneswar,Odisha,East,P012,Monitor,Electronics,Computers,2,14303.78,10800,0.15,24316.43,21600,2716.43,UPI,Delivered,Store
+ORD00391,2025-07-08,2025-07-10,C0094,Customer 094,Female,58,Consumer,Jaipur,Rajasthan,North,P012,Monitor,Electronics,Computers,5,13858.65,10800,0.0,69293.25,54000,15293.25,Debit Card,Delivered,Store
+ORD00392,2024-04-15,2024-04-17,C0022,Customer 022,Male,54,Consumer,Pune,Maharashtra,West,P011,Backpack,Fashion,Bags,3,1714.83,950,0.0,5144.49,2850,2294.49,Credit Card,Delivered,Store
+ORD00393,2025-07-08,2025-07-11,C0033,Customer 033,Female,35,Consumer,Delhi,Delhi,North,P008,Coffee Maker,Home Appliances,Kitchen,2,4054.81,2800,0.0,8109.62,5600,2509.62,Debit Card,Returned,Mobile App
+ORD00394,2025-08-16,2025-08-23,C0047,Customer 047,Female,55,Consumer,Chennai,Tamil Nadu,South,P012,Monitor,Electronics,Computers,4,14379.22,10800,0.2,46013.5,43200,2813.5,Net Banking,Delivered,Online
+ORD00395,2025-12-17,2025-12-18,C0032,Customer 032,Female,36,Corporate,Mumbai,Maharashtra,West,P002,Smartphone,Electronics,Mobiles,4,28813.82,21000,0.1,103729.75,84000,19729.75,Credit Card,Delivered,Online
+ORD00396,2024-07-04,2024-07-07,C0128,Customer 128,Male,62,Consumer,Bhubaneswar,Odisha,East,P009,Mixer Grinder,Home Appliances,Kitchen,4,5505.14,3700,0.05,20919.53,14800,6119.53,UPI,Delivered,Mobile App
+ORD00397,2024-07-29,2024-08-03,C0006,Customer 006,Male,28,Consumer,Chennai,Tamil Nadu,South,P010,Running Shoes,Fashion,Footwear,1,3256.7,1900,0.15,2768.19,1900,868.19,UPI,Delivered,Store
+ORD00398,2024-05-02,2024-05-06,C0052,Customer 052,Female,44,Corporate,Bengaluru,Karnataka,South,P006,Notebook Pack,Stationery,Notebooks,2,432.0,220,0.1,777.6,440,337.6,UPI,Delivered,Online
+ORD00399,2024-06-25,2024-06-27,C0068,Customer 068,Male,64,Consumer,Bengaluru,Karnataka,South,P012,Monitor,Electronics,Computers,2,15077.46,10800,0.05,28647.17,21600,7047.17,Credit Card,Delivered,Mobile App
+ORD00400,2024-04-06,2024-04-07,C0119,Customer 119,Male,40,Corporate,Chennai,Tamil Nadu,South,P004,Office Chair,Furniture,Chairs,5,8756.62,5600,0.05,41593.95,28000,13593.95,Debit Card,Delivered,Store
+ORD00401,2025-01-08,2025-01-12,C0019,Customer 019,Male,51,Consumer,Chennai,Tamil Nadu,South,P012,Monitor,Electronics,Computers,3,13829.1,10800,0.05,39412.93,32400,7012.93,Credit Card,Delivered,Online
+ORD00402,2024-07-18,2024-07-22,C0122,Customer 122,Male,22,Consumer,Jaipur,Rajasthan,North,P004,Office Chair,Furniture,Chairs,1,8666.7,5600,0.0,8666.7,5600,3066.7,UPI,Delivered,Store
+ORD00403,2024-02-16,2024-02-18,C0127,Customer 127,Male,36,Consumer,Jaipur,Rajasthan,North,P005,Desk,Furniture,Tables,3,12541.85,8200,0.15,31981.72,24600,7381.72,UPI,Delivered,Mobile App
+ORD00404,2024-05-06,2024-05-11,C0047,Customer 047,Female,55,Consumer,Chennai,Tamil Nadu,South,P008,Coffee Maker,Home Appliances,Kitchen,4,4334.32,2800,0.1,15603.55,11200,4403.55,Net Banking,Delivered,Store
+ORD00405,2025-11-27,2025-11-28,C0022,Customer 022,Male,54,Consumer,Pune,Maharashtra,West,P004,Office Chair,Furniture,Chairs,4,8309.29,5600,0.0,33237.16,22400,10837.16,Net Banking,Delivered,Online
+ORD00406,2024-01-23,2024-01-28,C0126,Customer 126,Male,25,Consumer,Bhubaneswar,Odisha,East,P008,Coffee Maker,Home Appliances,Kitchen,1,4172.02,2800,0.0,4172.02,2800,1372.02,Debit Card,Delivered,Store
+ORD00407,2025-02-02,2025-02-06,C0110,Customer 110,Male,43,Consumer,Hyderabad,Telangana,South,P007,Pen Set,Stationery,Writing,2,256.41,90,0.2,410.26,180,230.26,Debit Card,Delivered,Store
+ORD00408,2024-04-09,2024-04-16,C0020,Customer 020,Female,45,Consumer,Hyderabad,Telangana,South,P001,Laptop,Electronics,Computers,3,68246.16,52000,0.05,194501.56,156000,38501.56,Credit Card,Delivered,Online
+ORD00409,2024-05-30,2024-05-31,C0139,Customer 139,Female,19,Consumer,Kolkata,West Bengal,East,P001,Laptop,Electronics,Computers,3,67817.02,52000,0.0,203451.06,156000,47451.06,Debit Card,Returned,Store
+ORD00410,2024-11-14,2024-11-17,C0118,Customer 118,Male,26,Consumer,Mumbai,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,3,4032.75,2800,0.1,10888.43,8400,2488.43,UPI,Delivered,Online
+ORD00411,2025-12-10,2025-12-14,C0050,Customer 050,Female,42,Consumer,Hyderabad,Telangana,South,P001,Laptop,Electronics,Computers,4,65678.0,52000,0.15,223305.2,208000,15305.2,Net Banking,Delivered,Online
+ORD00412,2025-10-09,2025-10-13,C0014,Customer 014,Female,50,Corporate,Hyderabad,Telangana,South,P011,Backpack,Fashion,Bags,3,1759.49,950,0.2,4222.78,2850,1372.78,Credit Card,Delivered,Online
+ORD00413,2024-05-16,2024-05-19,C0068,Customer 068,Male,64,Consumer,Bengaluru,Karnataka,South,P005,Desk,Furniture,Tables,2,11750.81,8200,0.15,19976.38,16400,3576.38,Debit Card,Delivered,Online
+ORD00414,2024-09-30,2024-10-02,C0112,Customer 112,Female,59,Consumer,Hyderabad,Telangana,South,P010,Running Shoes,Fashion,Footwear,1,3255.0,1900,0.1,2929.5,1900,1029.5,UPI,Delivered,Store
+ORD00415,2024-08-28,2024-08-31,C0133,Customer 133,Female,57,Consumer,Jaipur,Rajasthan,North,P010,Running Shoes,Fashion,Footwear,5,3052.39,1900,0.0,15261.95,9500,5761.95,UPI,Delivered,Store
+ORD00416,2025-02-16,2025-02-20,C0045,Customer 045,Female,45,Consumer,Bhubaneswar,Odisha,East,P005,Desk,Furniture,Tables,5,12200.35,8200,0.1,54901.58,41000,13901.58,Debit Card,Delivered,Online
+ORD00417,2025-09-22,2025-09-27,C0042,Customer 042,Female,37,Consumer,Jaipur,Rajasthan,North,P008,Coffee Maker,Home Appliances,Kitchen,1,4281.5,2800,0.05,4067.42,2800,1267.42,Credit Card,Delivered,Online
+ORD00418,2024-01-02,2024-01-09,C0056,Customer 056,Male,35,Corporate,Hyderabad,Telangana,South,P006,Notebook Pack,Stationery,Notebooks,3,434.84,220,0.15,1108.84,660,448.84,UPI,Delivered,Online
+ORD00419,2025-04-25,2025-05-02,C0092,Customer 092,Male,46,Consumer,Chennai,Tamil Nadu,South,P001,Laptop,Electronics,Computers,3,63613.84,52000,0.2,152673.22,156000,-3326.78,Debit Card,Delivered,Mobile App
+ORD00420,2025-01-12,2025-01-14,C0100,Customer 100,Male,56,Corporate,Bengaluru,Karnataka,South,P007,Pen Set,Stationery,Writing,3,261.11,90,0.1,705.0,270,435.0,Net Banking,Delivered,Online
+ORD00421,2024-10-16,2024-10-21,C0132,Customer 132,Female,50,Consumer,Pune,Maharashtra,West,P002,Smartphone,Electronics,Mobiles,2,28673.25,21000,0.0,57346.5,42000,15346.5,Cash on Delivery,Returned,Online
+ORD00422,2024-02-25,2024-03-01,C0110,Customer 110,Male,43,Consumer,Hyderabad,Telangana,South,P002,Smartphone,Electronics,Mobiles,3,28936.38,21000,0.0,86809.14,63000,23809.14,Net Banking,Delivered,Mobile App
+ORD00423,2025-08-18,2025-08-24,C0008,Customer 008,Other,35,Small Business,Jaipur,Rajasthan,North,P011,Backpack,Fashion,Bags,3,1801.08,950,0.05,5133.08,2850,2283.08,Debit Card,Delivered,Store
+ORD00424,2025-01-29,2025-02-02,C0150,Customer 150,Female,47,Consumer,Jaipur,Rajasthan,North,P002,Smartphone,Electronics,Mobiles,3,27249.83,21000,0.05,77662.02,63000,14662.02,UPI,Delivered,Mobile App
+ORD00425,2024-02-17,2024-02-23,C0108,Customer 108,Female,41,Consumer,Kolkata,West Bengal,East,P001,Laptop,Electronics,Computers,2,66033.53,52000,0.05,125463.71,104000,21463.71,Cash on Delivery,Delivered,Online
+ORD00426,2025-05-09,2025-05-10,C0053,Customer 053,Male,31,Corporate,Mumbai,Maharashtra,West,P007,Pen Set,Stationery,Writing,5,258.04,90,0.2,1032.16,450,582.16,Cash on Delivery,Delivered,Store
+ORD00427,2024-11-23,2024-11-25,C0136,Customer 136,Female,60,Corporate,Pune,Maharashtra,West,P012,Monitor,Electronics,Computers,4,14251.74,10800,0.1,51306.26,43200,8106.26,UPI,Delivered,Online
+ORD00428,2024-08-18,2024-08-20,C0090,Customer 090,Female,25,Consumer,Hyderabad,Telangana,South,P008,Coffee Maker,Home Appliances,Kitchen,4,4143.03,2800,0.0,16572.12,11200,5372.12,UPI,Delivered,Online
+ORD00429,2025-05-25,2025-05-31,C0004,Customer 004,Female,39,Small Business,Kolkata,West Bengal,East,P009,Mixer Grinder,Home Appliances,Kitchen,2,5707.45,3700,0.15,9702.66,7400,2302.66,Credit Card,Delivered,Online
+ORD00430,2024-04-26,2024-05-03,C0005,Customer 005,Male,48,Consumer,Jaipur,Rajasthan,North,P001,Laptop,Electronics,Computers,4,67614.97,52000,0.2,216367.9,208000,8367.9,Net Banking,Delivered,Mobile App
+ORD00431,2024-12-10,2024-12-16,C0039,Customer 039,Male,26,Corporate,Hyderabad,Telangana,South,P006,Notebook Pack,Stationery,Notebooks,2,461.31,220,0.05,876.49,440,436.49,UPI,Delivered,Store
+ORD00432,2024-12-18,2024-12-21,C0059,Customer 059,Female,25,Consumer,Mumbai,Maharashtra,West,P004,Office Chair,Furniture,Chairs,4,8455.06,5600,0.05,32129.23,22400,9729.23,Cash on Delivery,Delivered,Online
+ORD00433,2025-05-17,2025-05-21,C0057,Customer 057,Male,33,Consumer,Bhubaneswar,Odisha,East,P007,Pen Set,Stationery,Writing,5,260.8,90,0.2,1043.2,450,593.2,Cash on Delivery,Delivered,Online
+ORD00434,2024-02-29,2024-03-06,C0052,Customer 052,Female,44,Corporate,Bengaluru,Karnataka,South,P009,Mixer Grinder,Home Appliances,Kitchen,5,5739.85,3700,0.1,25829.33,18500,7329.33,Debit Card,Delivered,Store
+ORD00435,2025-03-26,2025-03-30,C0119,Customer 119,Male,40,Corporate,Chennai,Tamil Nadu,South,P003,Headphones,Electronics,Accessories,2,3624.59,2100,0.0,7249.18,4200,3049.18,Debit Card,Delivered,Online
+ORD00436,2024-06-17,2024-06-23,C0086,Customer 086,Male,53,Consumer,Bhubaneswar,Odisha,East,P010,Running Shoes,Fashion,Footwear,4,3313.34,1900,0.05,12590.69,7600,4990.69,Net Banking,Delivered,Store
+ORD00437,2025-03-22,2025-03-27,C0058,Customer 058,Female,42,Small Business,Delhi,Delhi,North,P001,Laptop,Electronics,Computers,5,64977.63,52000,0.1,292399.33,260000,32399.33,Net Banking,Delivered,Store
+ORD00438,2025-01-13,2025-01-20,C0070,Customer 070,Female,50,Consumer,Pune,Maharashtra,West,P004,Office Chair,Furniture,Chairs,4,8900.57,5600,0.2,28481.82,22400,6081.82,Net Banking,Returned,Mobile App
+ORD00439,2025-09-11,2025-09-13,C0138,Customer 138,Female,49,Small Business,Mumbai,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,1,4208.76,2800,0.15,3577.45,2800,777.45,Debit Card,Delivered,Online
+ORD00440,2025-08-06,2025-08-10,C0090,Customer 090,Female,25,Consumer,Hyderabad,Telangana,South,P005,Desk,Furniture,Tables,5,11584.23,8200,0.0,57921.15,41000,16921.15,Debit Card,Delivered,Store
+ORD00441,2025-12-15,2025-12-16,C0073,Customer 073,Female,24,Small Business,Kolkata,West Bengal,East,P001,Laptop,Electronics,Computers,1,66333.32,52000,0.0,66333.32,52000,14333.32,Debit Card,Delivered,Online
+ORD00442,2025-08-15,2025-08-17,C0107,Customer 107,Male,32,Small Business,Nagpur,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,2,4218.52,2800,0.15,7171.48,5600,1571.48,Credit Card,Delivered,Online
+ORD00443,2025-04-21,2025-04-25,C0021,Customer 021,Male,50,Consumer,Chennai,Tamil Nadu,South,P004,Office Chair,Furniture,Chairs,3,8172.28,5600,0.2,19613.47,16800,2813.47,Debit Card,Delivered,Mobile App
+ORD00444,2024-07-24,2024-07-27,C0098,Customer 098,Male,20,Consumer,Mumbai,Maharashtra,West,P007,Pen Set,Stationery,Writing,1,257.48,90,0.05,244.61,90,154.61,Debit Card,Delivered,Mobile App
+ORD00445,2024-11-08,2024-11-12,C0077,Customer 077,Female,48,Consumer,Mumbai,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,3,4369.89,2800,0.1,11798.7,8400,3398.7,Net Banking,Delivered,Mobile App
+ORD00446,2025-07-27,2025-08-03,C0049,Customer 049,Female,40,Consumer,Hyderabad,Telangana,South,P010,Running Shoes,Fashion,Footwear,1,3138.17,1900,0.15,2667.44,1900,767.44,Debit Card,Delivered,Online
+ORD00447,2025-10-10,2025-10-14,C0035,Customer 035,Male,30,Corporate,Chennai,Tamil Nadu,South,P004,Office Chair,Furniture,Chairs,2,8772.09,5600,0.05,16666.97,11200,5466.97,Credit Card,Delivered,Store
+ORD00448,2024-02-03,2024-02-09,C0024,Customer 024,Female,38,Consumer,Bengaluru,Karnataka,South,P001,Laptop,Electronics,Computers,4,66446.11,52000,0.05,252495.22,208000,44495.22,Net Banking,Returned,Mobile App
+ORD00449,2024-03-24,2024-03-28,C0149,Customer 149,Male,30,Small Business,Pune,Maharashtra,West,P005,Desk,Furniture,Tables,4,12364.66,8200,0.05,46985.71,32800,14185.71,Net Banking,Delivered,Mobile App
+ORD00450,2024-07-10,2024-07-11,C0071,Customer 071,Male,51,Consumer,Bhubaneswar,Odisha,East,P002,Smartphone,Electronics,Mobiles,3,29071.97,21000,0.15,74133.52,63000,11133.52,Cash on Delivery,Returned,Online
+ORD00451,2024-07-12,2024-07-13,C0103,Customer 103,Male,36,Consumer,Jaipur,Rajasthan,North,P004,Office Chair,Furniture,Chairs,1,8870.22,5600,0.0,8870.22,5600,3270.22,Debit Card,Delivered,Online
+ORD00452,2025-03-23,2025-03-25,C0038,Customer 038,Female,27,Consumer,Jaipur,Rajasthan,North,P003,Headphones,Electronics,Accessories,2,3439.63,2100,0.1,6191.33,4200,1991.33,Credit Card,Delivered,Mobile App
+ORD00453,2025-02-23,2025-02-28,C0138,Customer 138,Female,49,Small Business,Mumbai,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,3,4124.65,2800,0.0,12373.95,8400,3973.95,Credit Card,Returned,Store
+ORD00454,2025-06-15,2025-06-19,C0037,Customer 037,Male,22,Consumer,Pune,Maharashtra,West,P004,Office Chair,Furniture,Chairs,1,8551.55,5600,0.1,7696.39,5600,2096.39,Cash on Delivery,Delivered,Store
+ORD00455,2024-04-14,2024-04-16,C0138,Customer 138,Female,49,Small Business,Mumbai,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,2,4241.52,2800,0.2,6786.43,5600,1186.43,UPI,Delivered,Store
+ORD00456,2025-02-18,2025-02-24,C0046,Customer 046,Male,19,Consumer,Nagpur,Maharashtra,West,P001,Laptop,Electronics,Computers,1,65223.46,52000,0.15,55439.94,52000,3439.94,Credit Card,Delivered,Online
+ORD00457,2025-04-25,2025-04-27,C0018,Customer 018,Male,18,Corporate,Kolkata,West Bengal,East,P010,Running Shoes,Fashion,Footwear,3,3152.01,1900,0.15,8037.63,5700,2337.63,UPI,Delivered,Online
+ORD00458,2025-07-10,2025-07-13,C0065,Customer 065,Male,23,Consumer,Pune,Maharashtra,West,P011,Backpack,Fashion,Bags,5,1746.57,950,0.05,8296.21,4750,3546.21,Credit Card,Delivered,Online
+ORD00459,2025-10-10,2025-10-13,C0076,Customer 076,Female,62,Consumer,Bhubaneswar,Odisha,East,P002,Smartphone,Electronics,Mobiles,4,27195.49,21000,0.0,108781.96,84000,24781.96,Cash on Delivery,Delivered,Mobile App
+ORD00460,2024-10-13,2024-10-15,C0037,Customer 037,Male,22,Consumer,Pune,Maharashtra,West,P009,Mixer Grinder,Home Appliances,Kitchen,2,5392.01,3700,0.0,10784.02,7400,3384.02,Debit Card,Delivered,Store
+ORD00461,2025-09-09,2025-09-14,C0133,Customer 133,Female,57,Consumer,Jaipur,Rajasthan,North,P005,Desk,Furniture,Tables,4,12348.81,8200,0.05,46925.48,32800,14125.48,Credit Card,Delivered,Online
+ORD00462,2024-08-05,2024-08-07,C0139,Customer 139,Female,19,Consumer,Kolkata,West Bengal,East,P007,Pen Set,Stationery,Writing,5,241.78,90,0.1,1088.01,450,638.01,UPI,Delivered,Store
+ORD00463,2025-07-09,2025-07-10,C0014,Customer 014,Female,50,Corporate,Hyderabad,Telangana,South,P003,Headphones,Electronics,Accessories,3,3540.3,2100,0.2,8496.72,6300,2196.72,Credit Card,Delivered,Online
+ORD00464,2025-03-31,2025-04-01,C0036,Customer 036,Female,52,Consumer,Nagpur,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,4,4167.91,2800,0.15,14170.89,11200,2970.89,Debit Card,Delivered,Online
+ORD00465,2024-01-29,2024-02-02,C0073,Customer 073,Female,24,Small Business,Kolkata,West Bengal,East,P001,Laptop,Electronics,Computers,4,65481.36,52000,0.0,261925.44,208000,53925.44,Cash on Delivery,Delivered,Online
+ORD00466,2025-04-27,2025-04-30,C0013,Customer 013,Male,24,Consumer,Chennai,Tamil Nadu,South,P002,Smartphone,Electronics,Mobiles,2,28655.75,21000,0.05,54445.92,42000,12445.92,Net Banking,Delivered,Mobile App
+ORD00467,2025-02-25,2025-03-03,C0144,Customer 144,Male,56,Corporate,Delhi,Delhi,North,P012,Monitor,Electronics,Computers,5,14833.89,10800,0.15,63044.03,54000,9044.03,Cash on Delivery,Delivered,Mobile App
+ORD00468,2024-04-30,2024-05-05,C0089,Customer 089,Female,62,Consumer,Bhubaneswar,Odisha,East,P006,Notebook Pack,Stationery,Notebooks,3,446.91,220,0.15,1139.62,660,479.62,Debit Card,Delivered,Mobile App
+ORD00469,2025-03-19,2025-03-21,C0129,Customer 129,Other,36,Corporate,Mumbai,Maharashtra,West,P012,Monitor,Electronics,Computers,3,15132.6,10800,0.15,38588.13,32400,6188.13,Net Banking,Delivered,Store
+ORD00470,2025-10-21,2025-10-23,C0100,Customer 100,Male,56,Corporate,Bengaluru,Karnataka,South,P007,Pen Set,Stationery,Writing,4,255.62,90,0.05,971.36,360,611.36,Cash on Delivery,Delivered,Online
+ORD00471,2024-12-04,2024-12-06,C0097,Customer 097,Female,43,Corporate,Bhubaneswar,Odisha,East,P003,Headphones,Electronics,Accessories,1,3356.55,2100,0.1,3020.9,2100,920.9,Cash on Delivery,Delivered,Online
+ORD00472,2025-07-11,2025-07-14,C0130,Customer 130,Female,63,Small Business,Kolkata,West Bengal,East,P011,Backpack,Fashion,Bags,3,1802.08,950,0.0,5406.24,2850,2556.24,Credit Card,Delivered,Mobile App
+ORD00473,2024-09-29,2024-10-02,C0095,Customer 095,Female,29,Consumer,Kolkata,West Bengal,East,P006,Notebook Pack,Stationery,Notebooks,3,469.25,220,0.05,1337.36,660,677.36,Credit Card,Delivered,Mobile App
+ORD00474,2024-10-21,2024-10-22,C0072,Customer 072,Male,56,Corporate,Kolkata,West Bengal,East,P004,Office Chair,Furniture,Chairs,2,8746.53,5600,0.0,17493.06,11200,6293.06,Credit Card,Delivered,Online
+ORD00475,2024-08-01,2024-08-06,C0034,Customer 034,Male,64,Corporate,Bengaluru,Karnataka,South,P008,Coffee Maker,Home Appliances,Kitchen,4,4275.89,2800,0.2,13682.85,11200,2482.85,Cash on Delivery,Delivered,Mobile App
+ORD00476,2024-12-30,2025-01-04,C0054,Customer 054,Female,54,Small Business,Bhubaneswar,Odisha,East,P006,Notebook Pack,Stationery,Notebooks,4,470.78,220,0.15,1600.65,880,720.65,UPI,Delivered,Mobile App
+ORD00477,2024-11-01,2024-11-03,C0042,Customer 042,Female,37,Consumer,Jaipur,Rajasthan,North,P012,Monitor,Electronics,Computers,2,15167.33,10800,0.2,24267.73,21600,2667.73,Debit Card,Delivered,Online
+ORD00478,2024-01-10,2024-01-12,C0094,Customer 094,Female,58,Consumer,Jaipur,Rajasthan,North,P009,Mixer Grinder,Home Appliances,Kitchen,4,5405.97,3700,0.0,21623.88,14800,6823.88,Credit Card,Delivered,Store
+ORD00479,2024-12-24,2024-12-30,C0082,Customer 082,Male,43,Small Business,Bengaluru,Karnataka,South,P008,Coffee Maker,Home Appliances,Kitchen,4,3996.54,2800,0.05,15186.85,11200,3986.85,Debit Card,Delivered,Online
+ORD00480,2024-07-18,2024-07-19,C0076,Customer 076,Female,62,Consumer,Bhubaneswar,Odisha,East,P003,Headphones,Electronics,Accessories,1,3545.35,2100,0.1,3190.82,2100,1090.82,UPI,Returned,Mobile App
+ORD00481,2025-09-05,2025-09-06,C0141,Customer 141,Female,49,Consumer,Nagpur,Maharashtra,West,P007,Pen Set,Stationery,Writing,5,248.27,90,0.0,1241.35,450,791.35,Debit Card,Delivered,Online
+ORD00482,2024-04-16,2024-04-21,C0012,Customer 012,Male,35,Consumer,Bhubaneswar,Odisha,East,P004,Office Chair,Furniture,Chairs,5,8608.59,5600,0.15,36586.51,28000,8586.51,Cash on Delivery,Delivered,Online
+ORD00483,2024-09-25,2024-09-29,C0083,Customer 083,Female,46,Consumer,Jaipur,Rajasthan,North,P009,Mixer Grinder,Home Appliances,Kitchen,2,5843.94,3700,0.05,11103.49,7400,3703.49,Credit Card,Delivered,Store
+ORD00484,2025-07-26,2025-07-29,C0064,Customer 064,Male,30,Consumer,Bengaluru,Karnataka,South,P008,Coffee Maker,Home Appliances,Kitchen,3,4174.74,2800,0.05,11898.01,8400,3498.01,Debit Card,Delivered,Online
+ORD00485,2024-11-14,2024-11-16,C0115,Customer 115,Male,56,Corporate,Mumbai,Maharashtra,West,P010,Running Shoes,Fashion,Footwear,2,3248.84,1900,0.1,5847.91,3800,2047.91,Net Banking,Delivered,Mobile App
+ORD00486,2024-09-30,2024-10-06,C0134,Customer 134,Female,39,Small Business,Bengaluru,Karnataka,South,P007,Pen Set,Stationery,Writing,4,244.58,90,0.0,978.32,360,618.32,Net Banking,Delivered,Online
+ORD00487,2025-09-09,2025-09-12,C0141,Customer 141,Female,49,Consumer,Nagpur,Maharashtra,West,P005,Desk,Furniture,Tables,3,12365.15,8200,0.0,37095.45,24600,12495.45,Net Banking,Delivered,Store
+ORD00488,2024-01-12,2024-01-16,C0066,Customer 066,Male,26,Small Business,Jaipur,Rajasthan,North,P001,Laptop,Electronics,Computers,5,63984.12,52000,0.1,287928.54,260000,27928.54,UPI,Returned,Online
+ORD00489,2024-01-04,2024-01-06,C0042,Customer 042,Female,37,Consumer,Jaipur,Rajasthan,North,P007,Pen Set,Stationery,Writing,1,246.77,90,0.05,234.43,90,144.43,Net Banking,Delivered,Online
+ORD00490,2025-02-28,2025-03-07,C0123,Customer 123,Male,55,Consumer,Bhubaneswar,Odisha,East,P002,Smartphone,Electronics,Mobiles,4,29268.2,21000,0.0,117072.8,84000,33072.8,Debit Card,Delivered,Online
+ORD00491,2025-01-16,2025-01-23,C0054,Customer 054,Female,54,Small Business,Bhubaneswar,Odisha,East,P009,Mixer Grinder,Home Appliances,Kitchen,3,5865.69,3700,0.05,16717.22,11100,5617.22,Net Banking,Delivered,Mobile App
+ORD00492,2025-08-29,2025-09-05,C0013,Customer 013,Male,24,Consumer,Chennai,Tamil Nadu,South,P011,Backpack,Fashion,Bags,3,1829.4,950,0.0,5488.2,2850,2638.2,Credit Card,Delivered,Store
+ORD00493,2025-11-24,2025-11-29,C0126,Customer 126,Male,25,Consumer,Bhubaneswar,Odisha,East,P012,Monitor,Electronics,Computers,4,13968.57,10800,0.05,53080.57,43200,9880.57,Credit Card,Delivered,Online
+ORD00494,2025-07-07,2025-07-12,C0111,Customer 111,Female,53,Corporate,Mumbai,Maharashtra,West,P010,Running Shoes,Fashion,Footwear,2,3253.92,1900,0.05,6182.45,3800,2382.45,Debit Card,Delivered,Mobile App
+ORD00495,2025-05-20,2025-05-26,C0080,Customer 080,Female,55,Consumer,Delhi,Delhi,North,P007,Pen Set,Stationery,Writing,1,259.14,90,0.05,246.18,90,156.18,Debit Card,Delivered,Online
+ORD00496,2024-10-21,2024-10-25,C0027,Customer 027,Male,44,Corporate,Mumbai,Maharashtra,West,P004,Office Chair,Furniture,Chairs,5,8440.93,5600,0.1,37984.19,28000,9984.19,Debit Card,Delivered,Mobile App
+ORD00497,2024-07-17,2024-07-24,C0027,Customer 027,Male,44,Corporate,Mumbai,Maharashtra,West,P005,Desk,Furniture,Tables,1,12043.94,8200,0.1,10839.55,8200,2639.55,Credit Card,Delivered,Online
+ORD00498,2025-04-21,2025-04-25,C0015,Customer 015,Female,51,Corporate,Delhi,Delhi,North,P011,Backpack,Fashion,Bags,4,1716.48,950,0.1,6179.33,3800,2379.33,Debit Card,Delivered,Online
+ORD00499,2024-07-30,2024-08-04,C0068,Customer 068,Male,64,Consumer,Bengaluru,Karnataka,South,P005,Desk,Furniture,Tables,3,11487.65,8200,0.0,34462.95,24600,9862.95,Debit Card,Delivered,Online
+ORD00500,2025-08-29,2025-08-31,C0049,Customer 049,Female,40,Consumer,Hyderabad,Telangana,South,P008,Coffee Maker,Home Appliances,Kitchen,2,4028.28,2800,0.0,8056.56,5600,2456.56,Cash on Delivery,Delivered,Online
+ORD00501,2024-09-01,2024-09-08,C0018,Customer 018,Male,18,Corporate,Kolkata,West Bengal,East,P006,Notebook Pack,Stationery,Notebooks,4,430.6,220,0.1,1550.16,880,670.16,Cash on Delivery,Delivered,Mobile App
+ORD00502,2025-05-02,2025-05-03,C0020,Customer 020,Female,45,Consumer,Hyderabad,Telangana,South,P012,Monitor,Electronics,Computers,1,13963.11,10800,0.05,13264.95,10800,2464.95,Credit Card,Delivered,Online
+ORD00503,2024-09-02,2024-09-03,C0140,Customer 140,Female,55,Small Business,Kolkata,West Bengal,East,P005,Desk,Furniture,Tables,3,11918.51,8200,0.0,35755.53,24600,11155.53,Debit Card,Delivered,Mobile App
+ORD00504,2025-12-24,2025-12-28,C0086,Customer 086,Male,53,Consumer,Bhubaneswar,Odisha,East,P002,Smartphone,Electronics,Mobiles,4,27166.46,21000,0.0,108665.84,84000,24665.84,UPI,Delivered,Online
+ORD00505,2025-12-07,2025-12-12,C0104,Customer 104,Male,24,Consumer,Pune,Maharashtra,West,P006,Notebook Pack,Stationery,Notebooks,2,453.66,220,0.05,861.95,440,421.95,UPI,Delivered,Online
+ORD00506,2024-11-13,2024-11-15,C0033,Customer 033,Female,35,Consumer,Delhi,Delhi,North,P001,Laptop,Electronics,Computers,1,68225.72,52000,0.2,54580.58,52000,2580.58,Debit Card,Cancelled,Online
+ORD00507,2025-09-05,2025-09-08,C0108,Customer 108,Female,41,Consumer,Kolkata,West Bengal,East,P001,Laptop,Electronics,Computers,1,62369.02,52000,0.0,62369.02,52000,10369.02,Credit Card,Delivered,Online
+ORD00508,2025-04-16,2025-04-22,C0020,Customer 020,Female,45,Consumer,Hyderabad,Telangana,South,P003,Headphones,Electronics,Accessories,2,3409.34,2100,0.15,5795.88,4200,1595.88,Credit Card,Delivered,Online
+ORD00509,2025-08-05,2025-08-07,C0010,Customer 010,Female,20,Corporate,Chennai,Tamil Nadu,South,P006,Notebook Pack,Stationery,Notebooks,3,439.37,220,0.1,1186.3,660,526.3,UPI,Delivered,Mobile App
+ORD00510,2024-11-06,2024-11-10,C0083,Customer 083,Female,46,Consumer,Jaipur,Rajasthan,North,P001,Laptop,Electronics,Computers,2,64693.02,52000,0.05,122916.74,104000,18916.74,Debit Card,Delivered,Store
+ORD00511,2025-12-16,2025-12-18,C0135,Customer 135,Female,55,Small Business,Jaipur,Rajasthan,North,P003,Headphones,Electronics,Accessories,3,3603.76,2100,0.2,8649.02,6300,2349.02,Credit Card,Returned,Store
+ORD00512,2025-03-15,2025-03-19,C0105,Customer 105,Female,29,Consumer,Delhi,Delhi,North,P008,Coffee Maker,Home Appliances,Kitchen,4,4139.13,2800,0.1,14900.87,11200,3700.87,Cash on Delivery,Delivered,Store
+ORD00513,2024-02-15,2024-02-18,C0122,Customer 122,Male,22,Consumer,Jaipur,Rajasthan,North,P002,Smartphone,Electronics,Mobiles,4,27660.76,21000,0.15,94046.58,84000,10046.58,Credit Card,Delivered,Online
+ORD00514,2025-05-22,2025-05-23,C0078,Customer 078,Male,38,Consumer,Jaipur,Rajasthan,North,P010,Running Shoes,Fashion,Footwear,4,3123.14,1900,0.05,11867.93,7600,4267.93,Cash on Delivery,Delivered,Online
+ORD00515,2024-03-01,2024-03-07,C0051,Customer 051,Male,57,Consumer,Bengaluru,Karnataka,South,P005,Desk,Furniture,Tables,3,12056.6,8200,0.1,32552.82,24600,7952.82,Cash on Delivery,Delivered,Mobile App
+ORD00516,2024-05-14,2024-05-17,C0048,Customer 048,Male,41,Consumer,Delhi,Delhi,North,P011,Backpack,Fashion,Bags,2,1854.01,950,0.05,3522.62,1900,1622.62,Cash on Delivery,Returned,Store
+ORD00517,2024-11-23,2024-11-28,C0113,Customer 113,Male,22,Consumer,Delhi,Delhi,North,P002,Smartphone,Electronics,Mobiles,2,27387.68,21000,0.15,46559.06,42000,4559.06,UPI,Delivered,Mobile App
+ORD00518,2025-07-15,2025-07-18,C0133,Customer 133,Female,57,Consumer,Jaipur,Rajasthan,North,P003,Headphones,Electronics,Accessories,3,3386.19,2100,0.05,9650.64,6300,3350.64,Net Banking,Delivered,Online
+ORD00519,2024-11-13,2024-11-18,C0066,Customer 066,Male,26,Small Business,Jaipur,Rajasthan,North,P008,Coffee Maker,Home Appliances,Kitchen,1,4145.18,2800,0.05,3937.92,2800,1137.92,UPI,Delivered,Store
+ORD00520,2024-12-07,2024-12-11,C0017,Customer 017,Female,50,Consumer,Nagpur,Maharashtra,West,P004,Office Chair,Furniture,Chairs,5,8599.47,5600,0.1,38697.61,28000,10697.61,Cash on Delivery,Delivered,Online
+ORD00521,2025-06-28,2025-07-04,C0072,Customer 072,Male,56,Corporate,Kolkata,West Bengal,East,P002,Smartphone,Electronics,Mobiles,3,27213.96,21000,0.0,81641.88,63000,18641.88,Cash on Delivery,Delivered,Store
+ORD00522,2024-08-31,2024-09-05,C0023,Customer 023,Female,44,Consumer,Pune,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,3,4266.68,2800,0.05,12160.04,8400,3760.04,Cash on Delivery,Delivered,Online
+ORD00523,2025-05-07,2025-05-08,C0048,Customer 048,Male,41,Consumer,Delhi,Delhi,North,P011,Backpack,Fashion,Bags,5,1874.76,950,0.1,8436.42,4750,3686.42,Net Banking,Delivered,Online
+ORD00524,2025-10-12,2025-10-18,C0093,Customer 093,Male,33,Small Business,Kolkata,West Bengal,East,P010,Running Shoes,Fashion,Footwear,4,3125.72,1900,0.15,10627.45,7600,3027.45,Debit Card,Delivered,Mobile App
+ORD00525,2025-01-15,2025-01-19,C0145,Customer 145,Male,51,Consumer,Kolkata,West Bengal,East,P004,Office Chair,Furniture,Chairs,4,8828.98,5600,0.15,30018.53,22400,7618.53,Cash on Delivery,Delivered,Mobile App
+ORD00526,2024-01-30,2024-02-03,C0092,Customer 092,Male,46,Consumer,Chennai,Tamil Nadu,South,P002,Smartphone,Electronics,Mobiles,5,29144.13,21000,0.15,123862.55,105000,18862.55,Debit Card,Delivered,Store
+ORD00527,2024-04-13,2024-04-17,C0008,Customer 008,Other,35,Small Business,Jaipur,Rajasthan,North,P006,Notebook Pack,Stationery,Notebooks,1,450.14,220,0.0,450.14,220,230.14,Debit Card,Delivered,Store
+ORD00528,2025-04-08,2025-04-11,C0026,Customer 026,Female,31,Corporate,Kolkata,West Bengal,East,P010,Running Shoes,Fashion,Footwear,1,3162.56,1900,0.0,3162.56,1900,1262.56,Debit Card,Delivered,Online
+ORD00529,2024-03-13,2024-03-18,C0009,Customer 009,Female,55,Consumer,Delhi,Delhi,North,P001,Laptop,Electronics,Computers,4,63374.91,52000,0.05,240824.66,208000,32824.66,Debit Card,Delivered,Online
+ORD00530,2025-06-07,2025-06-12,C0071,Customer 071,Male,51,Consumer,Bhubaneswar,Odisha,East,P006,Notebook Pack,Stationery,Notebooks,1,430.7,220,0.2,344.56,220,124.56,UPI,Delivered,Online
+ORD00531,2025-04-10,2025-04-12,C0100,Customer 100,Male,56,Corporate,Bengaluru,Karnataka,South,P007,Pen Set,Stationery,Writing,3,253.47,90,0.05,722.39,270,452.39,Cash on Delivery,Delivered,Online
+ORD00532,2024-10-18,2024-10-22,C0149,Customer 149,Male,30,Small Business,Pune,Maharashtra,West,P005,Desk,Furniture,Tables,4,12248.21,8200,0.2,39194.27,32800,6394.27,Debit Card,Cancelled,Online
+ORD00533,2024-04-03,2024-04-07,C0108,Customer 108,Female,41,Consumer,Kolkata,West Bengal,East,P010,Running Shoes,Fashion,Footwear,2,3249.28,1900,0.2,5198.85,3800,1398.85,Net Banking,Delivered,Store
+ORD00534,2025-10-05,2025-10-10,C0116,Customer 116,Male,56,Consumer,Bhubaneswar,Odisha,East,P002,Smartphone,Electronics,Mobiles,2,28859.14,21000,0.2,46174.62,42000,4174.62,Debit Card,Delivered,Online
+ORD00535,2025-11-22,2025-11-26,C0026,Customer 026,Female,31,Corporate,Kolkata,West Bengal,East,P001,Laptop,Electronics,Computers,2,65340.33,52000,0.1,117612.59,104000,13612.59,UPI,Delivered,Online
+ORD00536,2025-11-10,2025-11-11,C0149,Customer 149,Male,30,Small Business,Pune,Maharashtra,West,P007,Pen Set,Stationery,Writing,1,240.06,90,0.0,240.06,90,150.06,Cash on Delivery,Delivered,Mobile App
+ORD00537,2024-03-08,2024-03-13,C0128,Customer 128,Male,62,Consumer,Bhubaneswar,Odisha,East,P002,Smartphone,Electronics,Mobiles,1,27132.17,21000,0.15,23062.34,21000,2062.34,Net Banking,Delivered,Online
+ORD00538,2025-07-10,2025-07-15,C0112,Customer 112,Female,59,Consumer,Hyderabad,Telangana,South,P003,Headphones,Electronics,Accessories,2,3364.72,2100,0.05,6392.97,4200,2192.97,Credit Card,Delivered,Online
+ORD00539,2024-09-03,2024-09-04,C0013,Customer 013,Male,24,Consumer,Chennai,Tamil Nadu,South,P009,Mixer Grinder,Home Appliances,Kitchen,1,5421.77,3700,0.1,4879.59,3700,1179.59,Cash on Delivery,Delivered,Online
+ORD00540,2025-08-24,2025-08-26,C0075,Customer 075,Male,49,Consumer,Hyderabad,Telangana,South,P002,Smartphone,Electronics,Mobiles,3,27094.08,21000,0.1,73154.02,63000,10154.02,Cash on Delivery,Delivered,Online
+ORD00541,2025-05-18,2025-05-19,C0112,Customer 112,Female,59,Consumer,Hyderabad,Telangana,South,P012,Monitor,Electronics,Computers,3,13872.39,10800,0.15,35374.59,32400,2974.59,Net Banking,Delivered,Online
+ORD00542,2024-12-02,2024-12-06,C0122,Customer 122,Male,22,Consumer,Jaipur,Rajasthan,North,P011,Backpack,Fashion,Bags,4,1859.06,950,0.15,6320.8,3800,2520.8,Net Banking,Delivered,Store
+ORD00543,2024-11-03,2024-11-05,C0080,Customer 080,Female,55,Consumer,Delhi,Delhi,North,P009,Mixer Grinder,Home Appliances,Kitchen,3,5429.63,3700,0.0,16288.89,11100,5188.89,Cash on Delivery,Delivered,Online
+ORD00544,2024-04-21,2024-04-23,C0043,Customer 043,Female,33,Consumer,Mumbai,Maharashtra,West,P002,Smartphone,Electronics,Mobiles,3,26797.82,21000,0.15,68334.44,63000,5334.44,Debit Card,Delivered,Store
+ORD00545,2025-11-07,2025-11-09,C0076,Customer 076,Female,62,Consumer,Bhubaneswar,Odisha,East,P012,Monitor,Electronics,Computers,3,14185.55,10800,0.15,36173.15,32400,3773.15,Cash on Delivery,Delivered,Store
+ORD00546,2024-08-21,2024-08-24,C0106,Customer 106,Female,33,Corporate,Jaipur,Rajasthan,North,P007,Pen Set,Stationery,Writing,3,256.42,90,0.15,653.87,270,383.87,Cash on Delivery,Cancelled,Store
+ORD00547,2025-05-27,2025-06-03,C0020,Customer 020,Female,45,Consumer,Hyderabad,Telangana,South,P010,Running Shoes,Fashion,Footwear,1,3169.52,1900,0.0,3169.52,1900,1269.52,Credit Card,Delivered,Online
+ORD00548,2025-12-07,2025-12-08,C0089,Customer 089,Female,62,Consumer,Bhubaneswar,Odisha,East,P009,Mixer Grinder,Home Appliances,Kitchen,5,5392.66,3700,0.1,24266.97,18500,5766.97,Credit Card,Delivered,Online
+ORD00549,2025-12-29,2025-12-31,C0136,Customer 136,Female,60,Corporate,Pune,Maharashtra,West,P011,Backpack,Fashion,Bags,3,1725.18,950,0.1,4657.99,2850,1807.99,Cash on Delivery,Delivered,Online
+ORD00550,2025-01-13,2025-01-19,C0115,Customer 115,Male,56,Corporate,Mumbai,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,3,4237.5,2800,0.05,12076.88,8400,3676.88,Debit Card,Delivered,Store
+ORD00551,2024-07-01,2024-07-06,C0124,Customer 124,Male,61,Consumer,Jaipur,Rajasthan,North,P006,Notebook Pack,Stationery,Notebooks,1,428.05,220,0.05,406.65,220,186.65,Cash on Delivery,Delivered,Store
+ORD00552,2025-07-17,2025-07-24,C0027,Customer 027,Male,44,Corporate,Mumbai,Maharashtra,West,P005,Desk,Furniture,Tables,1,12357.65,8200,0.1,11121.89,8200,2921.89,Net Banking,Delivered,Mobile App
+ORD00553,2024-11-20,2024-11-25,C0043,Customer 043,Female,33,Consumer,Mumbai,Maharashtra,West,P001,Laptop,Electronics,Computers,3,67298.62,52000,0.15,171611.48,156000,15611.48,Cash on Delivery,Delivered,Mobile App
+ORD00554,2024-01-31,2024-02-05,C0136,Customer 136,Female,60,Corporate,Pune,Maharashtra,West,P007,Pen Set,Stationery,Writing,4,251.27,90,0.0,1005.08,360,645.08,UPI,Delivered,Store
+ORD00555,2024-06-17,2024-06-24,C0057,Customer 057,Male,33,Consumer,Bhubaneswar,Odisha,East,P011,Backpack,Fashion,Bags,5,1722.17,950,0.2,6888.68,4750,2138.68,UPI,Delivered,Mobile App
+ORD00556,2024-07-07,2024-07-08,C0102,Customer 102,Male,42,Consumer,Bengaluru,Karnataka,South,P001,Laptop,Electronics,Computers,5,67025.38,52000,0.1,301614.21,260000,41614.21,UPI,Delivered,Online
+ORD00557,2024-03-02,2024-03-04,C0103,Customer 103,Male,36,Consumer,Jaipur,Rajasthan,North,P007,Pen Set,Stationery,Writing,3,256.65,90,0.2,615.96,270,345.96,Net Banking,Delivered,Store
+ORD00558,2025-02-10,2025-02-12,C0067,Customer 067,Female,27,Corporate,Pune,Maharashtra,West,P010,Running Shoes,Fashion,Footwear,5,3056.62,1900,0.1,13754.79,9500,4254.79,UPI,Delivered,Store
+ORD00559,2025-01-11,2025-01-14,C0129,Customer 129,Other,36,Corporate,Mumbai,Maharashtra,West,P012,Monitor,Electronics,Computers,4,14127.03,10800,0.1,50857.31,43200,7657.31,Debit Card,Delivered,Store
+ORD00560,2025-12-26,2026-01-01,C0134,Customer 134,Female,39,Small Business,Bengaluru,Karnataka,South,P012,Monitor,Electronics,Computers,3,14628.72,10800,0.05,41691.85,32400,9291.85,UPI,Delivered,Online
+ORD00561,2025-10-04,2025-10-05,C0006,Customer 006,Male,28,Consumer,Chennai,Tamil Nadu,South,P004,Office Chair,Furniture,Chairs,3,8576.96,5600,0.0,25730.88,16800,8930.88,Debit Card,Delivered,Store
+ORD00562,2025-06-13,2025-06-20,C0110,Customer 110,Male,43,Consumer,Hyderabad,Telangana,South,P003,Headphones,Electronics,Accessories,2,3437.04,2100,0.1,6186.67,4200,1986.67,UPI,Delivered,Store
+ORD00563,2025-01-08,2025-01-15,C0016,Customer 016,Female,56,Consumer,Chennai,Tamil Nadu,South,P011,Backpack,Fashion,Bags,3,1839.63,950,0.0,5518.89,2850,2668.89,Credit Card,Delivered,Online
+ORD00564,2024-07-11,2024-07-15,C0019,Customer 019,Male,51,Consumer,Chennai,Tamil Nadu,South,P010,Running Shoes,Fashion,Footwear,2,3180.51,1900,0.05,6042.97,3800,2242.97,Net Banking,Delivered,Mobile App
+ORD00565,2025-09-10,2025-09-16,C0051,Customer 051,Male,57,Consumer,Bengaluru,Karnataka,South,P002,Smartphone,Electronics,Mobiles,4,26654.38,21000,0.1,95955.77,84000,11955.77,Net Banking,Delivered,Store
+ORD00566,2025-02-05,2025-02-12,C0136,Customer 136,Female,60,Corporate,Pune,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,3,4058.64,2800,0.15,10349.53,8400,1949.53,Credit Card,Delivered,Online
+ORD00567,2024-06-14,2024-06-16,C0108,Customer 108,Female,41,Consumer,Kolkata,West Bengal,East,P009,Mixer Grinder,Home Appliances,Kitchen,4,5619.44,3700,0.15,19106.1,14800,4306.1,Credit Card,Delivered,Online
+ORD00568,2024-07-28,2024-07-31,C0102,Customer 102,Male,42,Consumer,Bengaluru,Karnataka,South,P007,Pen Set,Stationery,Writing,4,243.21,90,0.1,875.56,360,515.56,UPI,Delivered,Online
+ORD00569,2025-02-19,2025-02-20,C0082,Customer 082,Male,43,Small Business,Bengaluru,Karnataka,South,P003,Headphones,Electronics,Accessories,1,3432.84,2100,0.0,3432.84,2100,1332.84,Credit Card,Delivered,Mobile App
+ORD00570,2025-06-28,2025-07-03,C0016,Customer 016,Female,56,Consumer,Chennai,Tamil Nadu,South,P005,Desk,Furniture,Tables,1,11683.55,8200,0.15,9931.02,8200,1731.02,Debit Card,Delivered,Online
+ORD00571,2024-07-19,2024-07-22,C0069,Customer 069,Female,18,Consumer,Bhubaneswar,Odisha,East,P001,Laptop,Electronics,Computers,1,62462.63,52000,0.2,49970.1,52000,-2029.9,Cash on Delivery,Delivered,Online
+ORD00572,2024-07-26,2024-07-30,C0075,Customer 075,Male,49,Consumer,Hyderabad,Telangana,South,P006,Notebook Pack,Stationery,Notebooks,4,471.31,220,0.15,1602.45,880,722.45,UPI,Delivered,Store
+ORD00573,2024-06-20,2024-06-23,C0050,Customer 050,Female,42,Consumer,Hyderabad,Telangana,South,P007,Pen Set,Stationery,Writing,4,238.62,90,0.1,859.03,360,499.03,UPI,Delivered,Online
+ORD00574,2024-09-18,2024-09-21,C0099,Customer 099,Male,58,Small Business,Kolkata,West Bengal,East,P005,Desk,Furniture,Tables,2,11581.57,8200,0.0,23163.14,16400,6763.14,Cash on Delivery,Delivered,Store
+ORD00575,2025-10-15,2025-10-17,C0150,Customer 150,Female,47,Consumer,Jaipur,Rajasthan,North,P012,Monitor,Electronics,Computers,1,14714.45,10800,0.05,13978.73,10800,3178.73,Cash on Delivery,Delivered,Store
+ORD00576,2024-09-26,2024-09-30,C0017,Customer 017,Female,50,Consumer,Nagpur,Maharashtra,West,P008,Coffee Maker,Home Appliances,Kitchen,5,4397.46,2800,0.15,18689.2,14000,4689.2,Credit Card,Delivered,Store
+ORD00577,2025-06-04,2025-06-06,C0131,Customer 131,Female,48,Consumer,Kolkata,West Bengal,East,P010,Running Shoes,Fashion,Footwear,2,3288.27,1900,0.05,6247.71,3800,2447.71,Cash on Delivery,Delivered,Online
+ORD00578,2025-12-29,2026-01-02,C0115,Customer 115,Male,56,Corporate,Mumbai,Maharashtra,West,P007,Pen Set,Stationery,Writing,5,240.18,90,0.2,960.72,450,510.72,Cash on Delivery,Delivered,Online
+ORD00579,2024-01-18,2024-01-22,C0150,Customer 150,Female,47,Consumer,Jaipur,Rajasthan,North,P006,Notebook Pack,Stationery,Notebooks,2,428.35,220,0.15,728.2,440,288.2,Cash on Delivery,Delivered,Store
+ORD00580,2024-01-06,2024-01-07,C0119,Customer 119,Male,40,Corporate,Chennai,Tamil Nadu,South,P006,Notebook Pack,Stationery,Notebooks,3,435.95,220,0.05,1242.46,660,582.46,Credit Card,Delivered,Online
+ORD00581,2025-07-21,2025-07-25,C0113,Customer 113,Male,22,Consumer,Delhi,Delhi,North,P008,Coffee Maker,Home Appliances,Kitchen,5,4037.99,2800,0.0,20189.95,14000,6189.95,Cash on Delivery,Delivered,Online
+ORD00582,2025-03-26,2025-04-01,C0130,Customer 130,Female,63,Small Business,Kolkata,West Bengal,East,P004,Office Chair,Furniture,Chairs,5,8426.73,5600,0.0,42133.65,28000,14133.65,Credit Card,Delivered,Mobile App
+ORD00583,2024-01-23,2024-01-27,C0062,Customer 062,Male,33,Corporate,Chennai,Tamil Nadu,South,P009,Mixer Grinder,Home Appliances,Kitchen,1,5451.25,3700,0.1,4906.12,3700,1206.12,Net Banking,Delivered,Mobile App
+ORD00584,2025-03-22,2025-03-27,C0096,Customer 096,Female,37,Consumer,Bhubaneswar,Odisha,East,P004,Office Chair,Furniture,Chairs,5,8151.55,5600,0.1,36681.97,28000,8681.97,Debit Card,Delivered,Mobile App
+ORD00585,2024-03-14,2024-03-17,C0106,Customer 106,Female,33,Corporate,Jaipur,Rajasthan,North,P002,Smartphone,Electronics,Mobiles,5,29371.04,21000,0.0,146855.2,105000,41855.2,UPI,Delivered,Online
+ORD00586,2025-05-29,2025-06-05,C0079,Customer 079,Male,62,Consumer,Mumbai,Maharashtra,West,P004,Office Chair,Furniture,Chairs,2,8316.19,5600,0.1,14969.14,11200,3769.14,Credit Card,Delivered,Store
+ORD00587,2024-12-11,2024-12-16,C0036,Customer 036,Female,52,Consumer,Nagpur,Maharashtra,West,P001,Laptop,Electronics,Computers,2,66753.38,52000,0.1,120156.08,104000,16156.08,Credit Card,Delivered,Online
+ORD00588,2025-04-17,2025-04-24,C0056,Customer 056,Male,35,Corporate,Hyderabad,Telangana,South,P009,Mixer Grinder,Home Appliances,Kitchen,5,5775.57,3700,0.05,27433.96,18500,8933.96,Credit Card,Delivered,Store
+ORD00589,2024-06-03,2024-06-04,C0148,Customer 148,Male,25,Consumer,Chennai,Tamil Nadu,South,P010,Running Shoes,Fashion,Footwear,4,3137.1,1900,0.1,11293.56,7600,3693.56,Debit Card,Delivered,Online
+ORD00590,2024-11-15,2024-11-21,C0106,Customer 106,Female,33,Corporate,Jaipur,Rajasthan,North,P005,Desk,Furniture,Tables,5,11494.88,8200,0.15,48853.24,41000,7853.24,UPI,Delivered,Online
+ORD00591,2025-04-28,2025-05-04,C0103,Customer 103,Male,36,Consumer,Jaipur,Rajasthan,North,P009,Mixer Grinder,Home Appliances,Kitchen,5,5696.33,3700,0.2,22785.32,18500,4285.32,Cash on Delivery,Delivered,Store
+ORD00592,2024-02-22,2024-02-27,C0064,Customer 064,Male,30,Consumer,Bengaluru,Karnataka,South,P011,Backpack,Fashion,Bags,1,1799.41,950,0.0,1799.41,950,849.41,Cash on Delivery,Delivered,Online
+ORD00593,2024-04-06,2024-04-13,C0061,Customer 061,Male,60,Consumer,Kolkata,West Bengal,East,P003,Headphones,Electronics,Accessories,5,3441.01,2100,0.0,17205.05,10500,6705.05,Debit Card,Delivered,Store
+ORD00594,2025-04-14,2025-04-21,C0051,Customer 051,Male,57,Consumer,Bengaluru,Karnataka,South,P012,Monitor,Electronics,Computers,2,14241.65,10800,0.1,25634.97,21600,4034.97,Net Banking,Delivered,Online
+ORD00595,2024-03-18,2024-03-25,C0108,Customer 108,Female,41,Consumer,Kolkata,West Bengal,East,P002,Smartphone,Electronics,Mobiles,1,28490.48,21000,0.05,27065.96,21000,6065.96,Cash on Delivery,Delivered,Online
+ORD00596,2025-03-01,2025-03-02,C0083,Customer 083,Female,46,Consumer,Jaipur,Rajasthan,North,P004,Office Chair,Furniture,Chairs,3,8510.36,5600,0.05,24254.53,16800,7454.53,Debit Card,Delivered,Mobile App
+ORD00597,2025-11-03,2025-11-10,C0113,Customer 113,Male,22,Consumer,Delhi,Delhi,North,P008,Coffee Maker,Home Appliances,Kitchen,3,4346.77,2800,0.1,11736.28,8400,3336.28,UPI,Delivered,Online
+ORD00598,2024-09-24,2024-09-26,C0027,Customer 027,Male,44,Corporate,Mumbai,Maharashtra,West,P004,Office Chair,Furniture,Chairs,1,8305.58,5600,0.05,7890.3,5600,2290.3,Debit Card,Delivered,Online
+ORD00599,2024-02-18,2024-02-23,C0128,Customer 128,Male,62,Consumer,Bhubaneswar,Odisha,East,P005,Desk,Furniture,Tables,1,11640.8,8200,0.0,11640.8,8200,3440.8,UPI,Delivered,Store
+ORD00600,2024-09-12,2024-09-14,C0066,Customer 066,Male,26,Small Business,Jaipur,Rajasthan,North,P001,Laptop,Electronics,Computers,3,63147.99,52000,0.2,151555.18,156000,-4444.82,Cash on Delivery,Delivered,Store

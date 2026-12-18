@@ -1,0 +1,29 @@
+STATISTICAL ANALYSIS
+
+1. Average Sales: 35,448.85
+2. Median Sales: 12,840.24
+3. Average Profit: 6,666.40
+4. Average Customer Age: 42.70
+
+CORRELATION FINDINGS
+
+1. Sales-Profit Correlation: 0.857
+2. Cost-Profit Correlation: 0.803
+3. Discount-Profit Correlation: -0.310
+4. Age-Profit Correlation: 0.037
+
+OUTLIER FINDINGS
+
+1. Sales Outliers: 60
+2. Cost Outliers: 61
+3. Profit Outliers: 48
+
+KEY OBSERVATIONS
+
+- Average sales are higher than median sales.
+- Sales have a strong positive correlation with profit.
+- Discount has a negative correlation with profit.
+- Higher discount groups show lower average profit.
+- Outliers were identified but not removed.
+
+Note: Dataset contains simulated business data.

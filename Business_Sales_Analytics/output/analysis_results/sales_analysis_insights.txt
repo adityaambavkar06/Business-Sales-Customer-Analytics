@@ -1,0 +1,24 @@
+SALES AND PRODUCT ANALYSIS
+
+1. 2024 Sales: 11,450,087.89
+2. 2025 Sales: 9,819,222.55
+3. Highest Sales Product: Laptop
+4. Highest Profit Product: Laptop
+5. Highest Sales Category: Electronics
+6. Highest Profit Margin Category: Stationery
+7. Highest Sales Region: South
+8. Highest Sales Channel: Online
+9. Highest Monthly Sales: November 2025
+10. Highest Discount Group: 20%
+
+KEY OBSERVATIONS
+
+- Sales declined by approximately 14.24% in 2025.
+- Laptop contributes the highest product sales.
+- Electronics generates the highest total category profit.
+- Stationery has the highest category profit margin.
+- South is the strongest region by total sales.
+- Online is the strongest sales channel.
+- The 20% discount group has the lowest total profit.
+
+Note: Dataset contains simulated business data.

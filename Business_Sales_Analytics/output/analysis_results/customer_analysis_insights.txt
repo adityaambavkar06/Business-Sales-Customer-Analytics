@@ -1,0 +1,18 @@
+CUSTOMER ANALYSIS
+
+1. Total Customers: 148
+2. Average Customer Age: 42.7
+3. Repeat Customers: 139
+4. Repeat Customer Percentage: 93.92%
+5. Average Orders per Customer: 4.05
+
+KEY FINDINGS
+
+- Consumer segment generates the highest sales.
+- Corporate segment has the highest profit margin.
+- Customer 073 generates the highest customer sales.
+- Jaipur is the highest sales city.
+- Maharashtra is the highest sales state.
+- Female customers generate the highest sales among gender groups.
+
+Note: Dataset contains simulated business data.

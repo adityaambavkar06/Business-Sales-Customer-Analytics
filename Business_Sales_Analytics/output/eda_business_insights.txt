@@ -1,0 +1,21 @@
+BUSINESS SALES AND CUSTOMER ANALYTICS
+
+1. Total Orders: 600
+2. Total Customers: 148
+3. Total Sales: 21,269,310.44
+4. Total Cost: 17,269,470
+5. Total Profit: 3,999,840.44
+6. Average Order Value: 35,448.85
+7. Total Quantity Sold: 1,829
+8. Profit Margin: 18.81%
+
+KEY FINDINGS
+
+1. South is the highest sales region.
+2. Electronics is the highest sales category.
+3. Online is the highest sales channel.
+4. November 2025 has the highest monthly sales.
+5. Four orders have negative profit.
+6. There are 31 returned orders and 29 cancelled orders.
+
+Note: Dataset contains simulated business data.
